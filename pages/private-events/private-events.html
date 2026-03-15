@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Private Event Venue | Patch Brewing Co. Gordonsville</title>
+  <meta name="description" content="Rent the pavilion, book the taproom, or reserve the lounge at Patch Brewing. 14 acres of outdoor space for any private event in Gordonsville, VA.">
+  <link rel="stylesheet" href="../../global/global.css">
+  <link rel="stylesheet" href="private-events.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": "#privateEvents",
+        "name": "Private Event Venue Rental",
+        "description": "Rent the outdoor pavilion, indoor taproom, or Patch Lounge for private events at Patch Brewing Company in Gordonsville, VA. Seasonal pricing, FareHarbor booking.",
+        "provider": {"@id": "#business"},
+        "areaServed": {
+          "@type": "State",
+          "name": "Virginia"
+        },
+        "serviceType": "Event Venue Rental"
+      },
+      {
+        "@type": "WebPage",
+        "url": "https://www.patchbrewingco.com/private-events",
+        "name": "Private Event Venue | Patch Brewing Co. Gordonsville",
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.patchbrewingco.com"},
+            {"@type": "ListItem", "position": 2, "name": "Private Events", "item": "https://www.patchbrewingco.com/private-events"}
+          ]
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Developer Handoff
+    Page: private-events
+    Interactive elements:
+    - .fareharbor-embed — FareHarbor booking widget embed; client to confirm embed code from fareharbor.com/embeds/book/patchbrewingco/
+    - form.inquiry-form — contact form submission; needs form submission handling (fetch/XHR to endpoint or Netlify Forms attribute)
+    State classes:
+    - .success-message.is-visible — shown after successful form submission
+    - .error-message.is-visible — shown after failed form submission
+    IDs used by JS:
+    - fareharbor-widget — FareHarbor embed target
+  -->
+
+  <!-- SITE HEADER — 2-Deep Pages (e.g., pages/private-events/private-events.html) -->
+  <!-- nav-overlay is injected by nav.js — do not include as a static HTML element -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+
+      <!-- Logo -->
+      <a class="nav__logo" href="../../index.html" aria-label="Patch Brewing Co. — Home">
+        PATCH BREWING CO.
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav__links" role="list">
+        <li class="nav__item"><a class="nav__link" href="../../pages/about/about.html">About</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/beer/beer.html">Beer</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/menu/menu.html">Menu</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/events/events.html">Events</a></li>
+        <li class="nav__item"><a class="nav__link" aria-current="page" href="../../pages/private-events/private-events.html">Private Events</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/visit-us/visit-us.html">Visit Us</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/contact/contact.html">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger Toggle (mobile) -->
+      <button
+        class="nav__toggle"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <!-- Mobile Nav Panel -->
+      <div class="nav__mobile-menu" id="mobile-menu" aria-hidden="true">
+        <ul class="nav__mobile-links" role="list">
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/about/about.html">About</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/beer/beer.html">Beer</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/menu/menu.html">Menu</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/events/events.html">Events</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" aria-current="page" href="../../pages/private-events/private-events.html">Private Events</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/visit-us/visit-us.html">Visit Us</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/contact/contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO — Character + Problem (SB7)
+         ============================================================ -->
+    <section class="hero hero--full-bleed pe-hero" aria-label="Page hero">
+      <img
+        class="hero__bg"
+        src="https://images.unsplash.com/photo-1566963774769-fa0c6c858c2e?w=1600&q=85"
+        alt="Guests seated at outdoor tables illuminated by warm string lights at an evening event"
+        width="1600"
+        height="900"
+        loading="eager"
+      >
+      <div class="hero__scrim pe-hero__scrim"></div>
+      <div class="hero__content container">
+        <h1>Host Something Worth Remembering</h1>
+        <p class="hero__sub body-large">14 acres. Indoor taproom. Outdoor pavilion. Your crew, your occasion.</p>
+        <p class="hero__body">Most venues are a room with a table and a list of rules about what you can bring. Patch is a destination &mdash; somewhere your guests actually want to arrive.</p>
+        <div class="cta-row mt-4">
+          <!-- COPY FLAG: FareHarbor booking link — client to confirm embed URL: fareharbor.com/embeds/book/patchbrewingco/ -->
+          <a class="btn-primary" href="#fareharbor-widget">Reserve Your Date</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EVENT SPACES — Guide: Authority (SB7)
+         ============================================================ -->
+    <section class="section section--parchment pe-spaces" id="event-spaces" aria-labelledby="spaces-heading">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">Our Spaces</span>
+          <h2 id="spaces-heading">Three Spaces. One Property.</h2>
+          <p>You&rsquo;re not renting a room. You&rsquo;re reserving a piece of 14 acres.</p>
+        </div>
+
+        <ul class="spaces-grid" role="list">
+
+          <!-- Patch Lounge -->
+          <li class="card space-card">
+            <div class="space-card__header">
+              <h3 class="card__title space-card__title">Patch Lounge</h3>
+              <span class="space-card__availability pill">Year-round</span>
+            </div>
+            <p class="card__body">Available year-round. Our indoor event space within the taproom &mdash; private enough for an intimate gathering, connected enough to the full taproom experience. Ideal for smaller groups.</p>
+            <dl class="space-card__details">
+              <div class="space-card__detail-row">
+                <dt class="space-card__detail-label">Capacity</dt>
+                <!-- COPY FLAG: [NEEDS CLIENT REVIEW] -->
+                <dd class="space-card__detail-value">[NEEDS CLIENT REVIEW]</dd>
+              </div>
+              <div class="space-card__detail-row">
+                <dt class="space-card__detail-label">Includes</dt>
+                <!-- COPY FLAG: [NEEDS CLIENT REVIEW: what's included in the rental — bar access, setup, AV, etc.] -->
+                <dd class="space-card__detail-value">[NEEDS CLIENT REVIEW: bar access, setup, AV, etc.]</dd>
+              </div>
+            </dl>
+          </li>
+
+          <!-- The Pavilion -->
+          <li class="card space-card">
+            <div class="space-card__header">
+              <h3 class="card__title space-card__title">The Pavilion</h3>
+              <span class="space-card__availability pill">March &ndash; October</span>
+            </div>
+            <p class="card__body">Our outdoor event space. When the weather cooperates, there&rsquo;s nothing like it &mdash; open air, 14 acres around you, room for a real crowd.</p>
+            <dl class="space-card__details">
+              <div class="space-card__detail-row">
+                <dt class="space-card__detail-label">Capacity</dt>
+                <!-- COPY FLAG: [NEEDS CLIENT REVIEW] -->
+                <dd class="space-card__detail-value">[NEEDS CLIENT REVIEW]</dd>
+              </div>
+              <div class="space-card__detail-row">
+                <dt class="space-card__detail-label">Includes</dt>
+                <!-- COPY FLAG: [NEEDS CLIENT REVIEW: what's included in the rental] -->
+                <dd class="space-card__detail-value">[NEEDS CLIENT REVIEW: what&rsquo;s included in the rental]</dd>
+              </div>
+            </dl>
+          </li>
+
+          <!-- Full Taproom Buyout -->
+          <li class="card space-card space-card--featured">
+            <div class="space-card__header">
+              <h3 class="card__title space-card__title">Full Taproom Buyout</h3>
+              <span class="space-card__availability pill">Year-round (seasonal rates)</span>
+            </div>
+            <p class="card__body">The whole place is yours. Taproom, outdoor areas, full staff, full bar. For occasions that deserve the entire property.</p>
+            <dl class="space-card__details">
+              <div class="space-card__detail-row">
+                <dt class="space-card__detail-label">Capacity</dt>
+                <!-- COPY FLAG: [NEEDS CLIENT REVIEW] -->
+                <dd class="space-card__detail-value">[NEEDS CLIENT REVIEW]</dd>
+              </div>
+              <div class="space-card__detail-row">
+                <dt class="space-card__detail-label">Includes</dt>
+                <!-- COPY FLAG: [NEEDS CLIENT REVIEW: what's included in buyout] -->
+                <dd class="space-card__detail-value">[NEEDS CLIENT REVIEW: what&rsquo;s included in buyout]</dd>
+              </div>
+            </dl>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PRICING
+         ============================================================ -->
+    <section class="section section--parchment pe-pricing" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">Pricing</span>
+          <h2 id="pricing-heading">Two Seasons. Real Numbers.</h2>
+        </div>
+
+        <div class="pricing-tables">
+
+          <!-- March – October -->
+          <div class="pricing-table">
+            <h3 class="pricing-table__season">March &ndash; October</h3>
+            <ul class="pricing-table__rows" role="list">
+              <li class="pricing-row">
+                <span class="pricing-row__space">Patch Lounge</span>
+                <!-- COPY FLAG: [NEEDS CLIENT REVIEW: current pricing] -->
+                <span class="pricing-row__price">[NEEDS CLIENT REVIEW]</span>
+              </li>
+              <li class="pricing-row">
+                <span class="pricing-row__space">The Pavilion</span>
+                <!-- COPY FLAG: [NEEDS CLIENT REVIEW: current pricing] -->
+                <span class="pricing-row__price">[NEEDS CLIENT REVIEW]</span>
+              </li>
+              <li class="pricing-row">
+                <span class="pricing-row__space">Full Taproom Buyout</span>
+                <!-- COPY FLAG: [NEEDS CLIENT REVIEW: current pricing] -->
+                <span class="pricing-row__price">[NEEDS CLIENT REVIEW]</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- November – February -->
+          <div class="pricing-table">
+            <h3 class="pricing-table__season">November &ndash; February</h3>
+            <ul class="pricing-table__rows" role="list">
+              <li class="pricing-row">
+                <span class="pricing-row__space">Patch Lounge</span>
+                <!-- COPY FLAG: [NEEDS CLIENT REVIEW: current pricing] -->
+                <span class="pricing-row__price">[NEEDS CLIENT REVIEW]</span>
+              </li>
+              <li class="pricing-row">
+                <span class="pricing-row__space">Full Taproom Buyout</span>
+                <!-- COPY FLAG: [NEEDS CLIENT REVIEW: current pricing] -->
+                <span class="pricing-row__price">[NEEDS CLIENT REVIEW]</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         THE EXPERIENCE — Guide: Empathy + Success Vision (SB7)
+         2-col layout with supporting image as visual break
+         ============================================================ -->
+    <section class="section section--parchment pe-experience" id="why-patch" aria-labelledby="experience-heading">
+      <div class="container pe-experience__inner">
+
+        <div class="pe-experience__copy">
+          <span class="eyebrow">Why Patch</span>
+          <h2 id="experience-heading">Your Guests Arrive to a Place, Not Just a Room.</h2>
+          <p>We know what&rsquo;s at stake when you&rsquo;re the one hosting. You made a promise &mdash; that the venue would be worth the drive, that the night would be memorable, that it wouldn&rsquo;t feel like every other event they&rsquo;ve attended this year.</p>
+          <p>Patch delivers on that promise without you having to explain it. The dog park is there. The food truck is there. The bar is there. Your guests walk in and they get it immediately.</p>
+          <p class="pe-experience__close">You actually enjoy your own event. That&rsquo;s the goal.</p>
+        </div>
+
+        <div class="pe-experience__image-col">
+          <!-- Visual break: supporting image serves as right column at desktop -->
+          <img
+            src="https://images.unsplash.com/photo-1757927936686-de42a18234bc?w=1200&q=85"
+            alt="Crowd of guests mingling and socializing at an outdoor event on a green lawn"
+            width="1200"
+            height="800"
+            loading="lazy"
+            class="pe-experience__img"
+          >
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BOOK IT — Direct CTA (SB7)
+         ============================================================ -->
+    <section class="section section--parchment pe-book" id="book" aria-labelledby="book-heading">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">Ready to Book</span>
+          <h2 id="book-heading">Reserve Your Date</h2>
+          <p>Check live availability and book your space directly online.</p>
+        </div>
+
+        <!-- FareHarbor embed placeholder -->
+        <div class="fareharbor-embed" id="fareharbor-widget">
+          <!-- COPY FLAG: FareHarbor booking widget — embed code from fareharbor.com/embeds/book/patchbrewingco/ — confirm embed is unchanged with client -->
+          <p class="placeholder-note">[Booking widget loads here — FareHarbor embed pending client confirmation]</p>
+        </div>
+
+        <p class="pe-book__sub-cta">Prefer to talk first? Use the form below and we&rsquo;ll reach out.</p>
+
+        <!-- ============================================================
+             CONTACT FORM — Private Events Inquiry
+             form.inquiry-form — Developer to add submission handling
+             ============================================================ -->
+        <form class="inquiry-form" action="#" method="POST" novalidate aria-label="Private events inquiry form">
+
+          <div class="form-row form-row--half">
+            <div class="form-group">
+              <label class="form-label" for="pe-name">Your Name</label>
+              <input
+                class="form-input"
+                type="text"
+                id="pe-name"
+                name="name"
+                placeholder="First and last"
+                autocomplete="name"
+                required
+                aria-required="true"
+              >
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pe-email">Email Address</label>
+              <input
+                class="form-input"
+                type="email"
+                id="pe-email"
+                name="email"
+                placeholder="you@email.com"
+                autocomplete="email"
+                required
+                aria-required="true"
+              >
+            </div>
+          </div>
+
+          <div class="form-row form-row--half">
+            <div class="form-group">
+              <label class="form-label" for="pe-date">Preferred Event Date</label>
+              <input
+                class="form-input"
+                type="text"
+                id="pe-date"
+                name="event-date"
+                placeholder="MM/DD/YYYY"
+              >
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pe-space">Which space interests you?</label>
+              <select class="form-input form-select" id="pe-space" name="space">
+                <option value="" disabled selected>Select a space</option>
+                <option value="patch-lounge">Patch Lounge</option>
+                <option value="pavilion">The Pavilion</option>
+                <option value="taproom-buyout">Full Taproom Buyout</option>
+                <option value="not-sure">Not sure yet</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row form-row--half">
+            <div class="form-group">
+              <label class="form-label" for="pe-guests">Estimated guest count</label>
+              <input
+                class="form-input"
+                type="number"
+                id="pe-guests"
+                name="guest-count"
+                placeholder="Approximate number of guests"
+                min="1"
+              >
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="pe-message">Tell us about your event</label>
+              <textarea
+                class="form-input form-textarea"
+                id="pe-message"
+                name="message"
+                placeholder="Type, date, any questions"
+                rows="5"
+              ></textarea>
+            </div>
+          </div>
+
+          <div class="form-row form-row--submit">
+            <button class="btn-primary form-submit" type="submit">Send My Inquiry</button>
+          </div>
+
+          <!-- Inline success message — shown (.is-visible) after successful submission via Developer JS -->
+          <div class="success-message" role="alert" aria-live="polite">
+            We got it &mdash; someone from the Patch team will be in touch within one business day. If you haven&rsquo;t heard from us in 48 hours, email us directly at <!-- COPY FLAG: [NEEDS CLIENT REVIEW: email address] -->[email address pending client confirmation].
+          </div>
+
+          <!-- Inline error message — shown (.is-visible) after failed submission via Developer JS -->
+          <div class="error-message" role="alert" aria-live="assertive">
+            Something went wrong with the form. Refresh the page and try again, or email us directly at <!-- COPY FLAG: [NEEDS CLIENT REVIEW: email address] -->[email address pending client confirmation].
+          </div>
+
+        </form>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FAQ — Before You Book
+         ============================================================ -->
+    <section class="section section--parchment pe-faq" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-intro section-intro--centered">
+          <span class="eyebrow">Quick Answers</span>
+          <h2 id="faq-heading">Before You Book</h2>
+        </div>
+
+        <ul class="faq-list" role="list">
+
+          <li class="faq-item">
+            <h3 class="faq-item__question">Is there a minimum group size?</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: minimum guest count for each space] -->
+            <p class="faq-item__answer text-muted">[NEEDS CLIENT REVIEW: minimum guest count for each space]</p>
+          </li>
+
+          <li class="faq-item">
+            <h3 class="faq-item__question">What&rsquo;s the deposit policy?</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: deposit percentage or flat amount, refund policy] -->
+            <p class="faq-item__answer text-muted">[NEEDS CLIENT REVIEW: deposit percentage or flat amount, refund policy]</p>
+          </li>
+
+          <li class="faq-item">
+            <h3 class="faq-item__question">Can we bring outside food or alcohol?</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: outside food and outside alcohol policies] -->
+            <p class="faq-item__answer text-muted">[NEEDS CLIENT REVIEW: outside food and outside alcohol policies]</p>
+          </li>
+
+          <li class="faq-item">
+            <h3 class="faq-item__question">Are dogs allowed at private events?</h3>
+            <p class="faq-item__answer text-muted">Dogs are welcome on the property and in outdoor spaces. The off-leash dog park is available during your event for guests who bring their dogs.</p>
+            <!-- COPY FLAG: confirm any restrictions specific to buyout/indoor -->
+            <p class="faq-item__note text-small text-muted">[NEEDS CLIENT REVIEW: confirm any restrictions specific to buyout or indoor rental]</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SITE FOOTER — 2-Deep Pages -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer__upper">
+        <div class="footer__grid">
+
+          <div class="footer__col">
+            <p class="footer__col-title">Visit</p>
+            <ul class="footer__links" role="list">
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/visit-us/visit-us.html">Visit Us</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/events/events.html">Events</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/private-events/private-events.html">Private Events</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <p class="footer__col-title">Explore</p>
+            <ul class="footer__links" role="list">
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/beer/beer.html">Beer</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/menu/menu.html">Menu</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/about/about.html">About</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/contact/contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <p class="footer__col-title">Connect</p>
+            <p class="footer__tagline">Your neighborhood brewery, regardless of your current neighborhood.</p>
+            <ul class="footer__social-links" role="list">
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.facebook.com/Patchbrewingco" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on Facebook">Facebook</a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.instagram.com/patchbrewingco" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on Instagram">Instagram</a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.tiktok.com/@patchbrewingco" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on TikTok">TikTok</a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.tripadvisor.com/Restaurant_Review-g57936-d23871373-Reviews-Patch_Brewing_Company-Gordonsville_Virginia.html" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on TripAdvisor">TripAdvisor</a>
+              </li>
+            </ul>
+          </div>
+
+        </div><!-- /.footer__grid -->
+      </div><!-- /.footer__upper -->
+
+      <div class="footer__legal">
+        <p>&copy; <span id="copyright-year"></span> Patch Brewing Company. Gordonsville, Virginia.</p>
+      </div>
+
+    </div><!-- /.container -->
+  </footer>
+
+  <script src="../../global/nav.js" defer></script>
+  <script src="private-events.js" defer></script>
+
+</body>
+</html>

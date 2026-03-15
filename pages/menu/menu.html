@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Menu | County Line Food Truck | Patch Brewing</title>
+  <meta name="description" content="Full menu from the County Line Food Truck at Patch Brewing. Smash burgers, bratwursts, salads, and sharables. Served fresh every day we're open.">
+  <link rel="stylesheet" href="../../global/global.css">
+  <link rel="stylesheet" href="menu.css">
+
+  <!-- SCHEMA TODO (before go-live): expand MenuItem list with all confirmed menu items, prices, and descriptions from the current County Line Food Truck menu -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Menu",
+        "@id": "#menu",
+        "name": "County Line Food Truck Menu",
+        "description": "Full food menu served at Patch Brewing Company from the County Line Food Truck.",
+        "url": "https://www.patchbrewingco.com/menu",
+        "hasMenuSection": [
+          {
+            "@type": "MenuSection",
+            "name": "Burgers",
+            "hasMenuItem": [
+              {
+                "@type": "MenuItem",
+                "name": "The Patch Burger",
+                "description": "3.3oz Seven Hills Beef, Potato Bun, Bacon, American Cheese, Grilled Onions, Pickles, Patch Sauce",
+                "offers": {"@type": "Offer", "price": "12.50", "priceCurrency": "USD"}
+              },
+              {
+                "@type": "MenuItem",
+                "name": "Hot & Messy Burger",
+                "description": "3.3oz Seven Hills Beef, Potato Bun, Beer Cheese, Bacon Crumbles, Diced Cherry Peppers",
+                "offers": {"@type": "Offer", "price": "12.50", "priceCurrency": "USD"}
+              },
+              {
+                "@type": "MenuItem",
+                "name": "Cowboy Bill Burger",
+                "description": "3.3oz Seven Hills Beef, Potato Bun, Bacon, American Cheese, Onion Ring, BBQ Sauce",
+                "offers": {"@type": "Offer", "price": "12.50", "priceCurrency": "USD"}
+              }
+            ]
+          },
+          {
+            "@type": "MenuSection",
+            "name": "Bratwursts",
+            "hasMenuItem": [
+              {
+                "@type": "MenuItem",
+                "name": "The Patch Brat",
+                "description": "1/4lb Pork Bratwurst, Potato Bun, Bacon, American Cheese, Grilled Onions, Dill Pickles, Patch Sauce",
+                "offers": {"@type": "Offer", "price": "12.50", "priceCurrency": "USD"}
+              }
+            ]
+          },
+          {
+            "@type": "MenuSection",
+            "name": "Baskets & Sides",
+            "hasMenuItem": [
+              {
+                "@type": "MenuItem",
+                "name": "Basket of French Fries",
+                "offers": {"@type": "Offer", "price": "7.00", "priceCurrency": "USD"}
+              },
+              {
+                "@type": "MenuItem",
+                "name": "Basket of Onion Rings",
+                "offers": {"@type": "Offer", "price": "8.00", "priceCurrency": "USD"}
+              }
+            ]
+          }
+        ],
+        "inLanguage": "en",
+        "provider": {"@id": "#business"}
+      },
+      {
+        "@type": "WebPage",
+        "url": "https://www.patchbrewingco.com/menu",
+        "name": "Food Menu | County Line Food Truck | Patch Brewing",
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.patchbrewingco.com"},
+            {"@type": "ListItem", "position": 2, "name": "Menu", "item": "https://www.patchbrewingco.com/menu"}
+          ]
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- SITE HEADER — 2-Deep Pages (e.g., pages/menu/menu.html) -->
+  <!-- nav-overlay is injected by nav.js — do not include as a static HTML element -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+
+      <!-- Logo -->
+      <a class="nav__logo" href="../../index.html" aria-label="Patch Brewing Co. — Home">
+        PATCH BREWING CO.
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav__links" role="list">
+        <li class="nav__item"><a class="nav__link" href="../../pages/about/about.html">About</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/beer/beer.html">Beer</a></li>
+        <li class="nav__item"><a class="nav__link" aria-current="page" href="../../pages/menu/menu.html">Menu</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/events/events.html">Events</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/private-events/private-events.html">Private Events</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/visit-us/visit-us.html">Visit Us</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/contact/contact.html">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger Toggle (mobile) -->
+      <button
+        class="nav__toggle"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <!-- Mobile Nav Panel -->
+      <div class="nav__mobile-menu" id="mobile-menu" aria-hidden="true">
+        <ul class="nav__mobile-links" role="list">
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/about/about.html">About</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/beer/beer.html">Beer</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" aria-current="page" href="../../pages/menu/menu.html">Menu</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/events/events.html">Events</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/private-events/private-events.html">Private Events</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/visit-us/visit-us.html">Visit Us</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/contact/contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO
+         ============================================================ -->
+    <section class="hero hero--full-bleed menu-hero" aria-label="Page hero">
+      <img
+        class="hero__bg"
+        src="https://images.unsplash.com/photo-1529973565457-a60a2ccf750d?w=1600&q=85"
+        alt="Person holding a freshly assembled burger with green lettuce and tomato visible"
+        width="1600"
+        height="900"
+        loading="eager"
+      >
+      <div class="hero__scrim"></div>
+      <div class="hero__content container">
+        <h1>The County Line Food Truck</h1>
+        <p class="hero__sub body-large">Fresh every day we&rsquo;re open. On-site, not catered in.</p>
+        <p class="hero__body">The County Line isn&rsquo;t a food option &mdash; it&rsquo;s part of the property. The food truck is there when the taproom is open. Order at the window, grab a beer, and find a spot.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BURGERS
+         ============================================================ -->
+    <section class="section section--parchment menu-section" id="burgers" aria-labelledby="burgers-heading">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">Burgers</span>
+          <h2 id="burgers-heading">The Patch Stack</h2>
+          <p>Smash-style patties, house sauces, real toppings. This is the menu section most people start with.</p>
+        </div>
+        <ul class="menu-grid" role="list">
+          <li class="menu-item">
+            <h3 class="menu-item__name">The Patch Burger</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+          <li class="menu-item">
+            <h3 class="menu-item__name">Hot &amp; Messy Burger</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+          <li class="menu-item">
+            <h3 class="menu-item__name">Brunch Royale Burger</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+          <li class="menu-item">
+            <h3 class="menu-item__name">Cowboy Bill</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+          <li class="menu-item">
+            <h3 class="menu-item__name">The Classic</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+          <li class="menu-item">
+            <h3 class="menu-item__name">The Cow Jumped Over The Shroom</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BRATWURSTS
+         ============================================================ -->
+    <section class="section section--parchment menu-section menu-section--alt" id="bratwursts" aria-labelledby="brats-heading">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">Bratwursts</span>
+          <h2 id="brats-heading">The Brat List</h2>
+        </div>
+        <ul class="menu-grid" role="list">
+          <li class="menu-item">
+            <h3 class="menu-item__name">Hot and Messy Brat</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+          <li class="menu-item">
+            <h3 class="menu-item__name">The Patch Brat</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+          <li class="menu-item">
+            <h3 class="menu-item__name">MushSwiss Brat</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+          <li class="menu-item">
+            <h3 class="menu-item__name">Classic German Brat</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         KIDS MENU
+         ============================================================ -->
+    <section class="section section--parchment menu-section menu-section--kids" id="kids-menu" aria-labelledby="kids-heading">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">Kids Menu</span>
+          <h2 id="kids-heading">For the Younger Crew</h2>
+        </div>
+        <ul class="menu-grid" role="list">
+          <li class="menu-item">
+            <h3 class="menu-item__name">Chicken Tender Basket</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+          <li class="menu-item">
+            <h3 class="menu-item__name">Just A Hot Dog</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+          <li class="menu-item">
+            <h3 class="menu-item__name">Grilled Cheese</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+          <li class="menu-item">
+            <h3 class="menu-item__name">Just A Cheeseburger</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BASKETS & SIDES
+         ============================================================ -->
+    <section class="section section--parchment menu-section" id="sides" aria-labelledby="sides-heading">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow" id="sides-heading">Baskets &amp; Sides</span>
+        </div>
+        <ul class="menu-grid" role="list">
+          <li class="menu-item">
+            <h3 class="menu-item__name">French Fries</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+          <li class="menu-item">
+            <h3 class="menu-item__name">Onion Rings</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+          <li class="menu-item">
+            <h3 class="menu-item__name">Cheese Curds</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SHARABLES
+         ============================================================ -->
+    <section class="section section--parchment menu-section menu-section--alt" id="sharables" aria-labelledby="sharables-heading">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">Sharables</span>
+          <h2 id="sharables-heading">For the Table</h2>
+        </div>
+        <ul class="menu-grid" role="list">
+          <li class="menu-item">
+            <h3 class="menu-item__name">Patch Nachos</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+          <li class="menu-item">
+            <h3 class="menu-item__name">Chili Cheese Bacon Fries</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SALADS
+         ============================================================ -->
+    <section class="section section--parchment menu-section" id="salads" aria-labelledby="salads-heading">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow" id="salads-heading">Salads</span>
+        </div>
+        <ul class="menu-grid" role="list">
+          <li class="menu-item">
+            <h3 class="menu-item__name">Caesar</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+          <li class="menu-item">
+            <h3 class="menu-item__name">Mixed Greens</h3>
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: description] -->
+            <p class="menu-item__desc text-muted">[NEEDS CLIENT REVIEW: description]</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MENU NOTE
+         ============================================================ -->
+    <section class="section section--parchment menu-note-section" aria-label="Menu notes and allergen information">
+      <div class="container">
+        <div class="menu-note">
+          <p class="text-small text-muted">Kitchen closes at 8PM. Items marked with an asterisk (*) may be served undercooked or contain raw ingredients &mdash; consuming undercooked meat, poultry, seafood, shellfish, or eggs may increase your risk of foodborne illness.</p>
+          <!-- COPY FLAG: [NEEDS CLIENT REVIEW: confirm allergen disclaimer language and which items carry the asterisk] -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CLOSING CTA — FOREST FLOOR GREEN
+         ============================================================ -->
+    <section class="section section--green menu-cta" aria-label="See what's on tap">
+      <div class="container text-center">
+        <h2 class="text-parchment">Pair It with Something Cold</h2>
+        <p class="text-parchment menu-cta__body">The food&rsquo;s better with a beer. Or a cider. Or whatever you&rsquo;re having.</p>
+        <a class="btn-primary" href="../../pages/beer/beer.html">See What&rsquo;s On Tap</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SITE FOOTER — 2-Deep Pages (e.g., pages/menu/menu.html) -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <!-- Upper: 3-column grid -->
+      <div class="footer__upper">
+        <div class="footer__grid">
+
+          <!-- Column 1: Visit -->
+          <div class="footer__col">
+            <p class="footer__col-title">Visit</p>
+            <ul class="footer__links" role="list">
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/visit-us/visit-us.html">Visit Us</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/events/events.html">Events</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/private-events/private-events.html">Private Events</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Explore -->
+          <div class="footer__col">
+            <p class="footer__col-title">Explore</p>
+            <ul class="footer__links" role="list">
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/beer/beer.html">Beer</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/menu/menu.html">Menu</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/about/about.html">About</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/contact/contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Connect -->
+          <div class="footer__col">
+            <p class="footer__col-title">Connect</p>
+            <p class="footer__tagline">Your neighborhood brewery, regardless of your current neighborhood.</p>
+            <ul class="footer__social-links" role="list">
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.facebook.com/Patchbrewingco" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on Facebook">Facebook</a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.instagram.com/patchbrewingco" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on Instagram">Instagram</a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.tiktok.com/@patchbrewingco" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on TikTok">TikTok</a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.tripadvisor.com/Restaurant_Review-g57936-d23871373-Reviews-Patch_Brewing_Company-Gordonsville_Virginia.html" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on TripAdvisor">TripAdvisor</a>
+              </li>
+            </ul>
+          </div>
+
+        </div><!-- /.footer__grid -->
+      </div><!-- /.footer__upper -->
+
+      <!-- Legal bar -->
+      <div class="footer__legal">
+        <p>&copy; <span id="copyright-year"></span> Patch Brewing Company. Gordonsville, Virginia.</p>
+      </div>
+
+    </div><!-- /.container -->
+  </footer>
+
+  <script src="../../global/nav.js" defer></script>
+
+</body>
+</html>

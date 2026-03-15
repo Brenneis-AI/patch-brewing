@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tap List &amp; Craft Beers | Patch Brewing Co.</title>
+  <meta name="description" content="See what's on tap at Patch Brewing — house-crafted beers, local ciders, wines, and canned cocktails in Gordonsville, VA. Updated regularly.">
+
+  <!-- JSON-LD Structured Data — Beer -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "#beer",
+        "url": "https://www.patchbrewingco.com/beer",
+        "name": "Tap List & Craft Beers | Patch Brewing Co.",
+        "description": "See what's on tap at Patch Brewing — house-crafted beers, local ciders, wines, and canned cocktails in Gordonsville, VA. Updated regularly.",
+        "about": {"@id": "#business"},
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.patchbrewingco.com"},
+            {"@type": "ListItem", "position": 2, "name": "Beer", "item": "https://www.patchbrewingco.com/beer"}
+          ]
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="../../global/global.css">
+  <link rel="stylesheet" href="beer.css">
+</head>
+<body>
+
+  <!-- Skip Link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- SITE HEADER — 2-Deep Pages -->
+  <!-- nav-overlay is injected by nav.js — do not include as a static HTML element -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+
+      <!-- Logo -->
+      <a class="nav__logo" href="../../index.html" aria-label="Patch Brewing Co. — Home">
+        PATCH BREWING CO.
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav__links" role="list">
+        <li class="nav__item"><a class="nav__link" href="../../pages/about/about.html">About</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/beer/beer.html" aria-current="page">Beer</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/menu/menu.html">Menu</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/events/events.html">Events</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/private-events/private-events.html">Private Events</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/visit-us/visit-us.html">Visit Us</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/contact/contact.html">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger Toggle (mobile) -->
+      <button
+        class="nav__toggle"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <!-- Mobile Nav Panel -->
+      <div class="nav__mobile-menu" id="mobile-menu" aria-hidden="true">
+        <ul class="nav__mobile-links" role="list">
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/about/about.html">About</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/beer/beer.html" aria-current="page">Beer</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/menu/menu.html">Menu</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/events/events.html">Events</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/private-events/private-events.html">Private Events</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/visit-us/visit-us.html">Visit Us</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/contact/contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         PAGE HERO
+         ============================================================ -->
+    <section class="beer-hero hero hero--full-bleed" aria-label="Beer page hero">
+      <img
+        class="hero__bg"
+        src="https://images.unsplash.com/photo-1546622891-02c72c1537b6?w=1600&q=85"
+        alt="Bartender filling a pint glass with draft beer at a brewery tap"
+        width="1600"
+        height="900"
+        loading="eager"
+      >
+      <div class="beer-hero__scrim"></div>
+      <div class="beer-hero__content">
+        <h1>What's On Tap</h1>
+        <p class="beer-hero__sub">House-brewed beer, local ciders, wines, and canned cocktails. Updated when the taps change — which they do.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         HOUSE BREWS — Harvest Amber section
+         SECOND of two amber sections site-wide
+         Irregular tap list grid: row 1 3-across, row 2 offset right
+         ============================================================ -->
+    <section class="section section--amber house-brews" aria-labelledby="house-brews-heading">
+      <div class="container">
+        <div class="section-intro--centered">
+          <span class="eyebrow">House Brews</span>
+          <h2 id="house-brews-heading" class="chalk-headline house-brews__headline">Made in Gordonsville</h2>
+        </div>
+
+        <!-- IRREGULAR TAP LIST GRID — layout boldness moment
+             Row 1: 3 cards across
+             Row 2: 3 cards, shifted right by ~16.666% + gap
+             On mobile/tablet: standard single or 2-col stack (no offset)
+        -->
+        <ul class="tap-list" role="list" aria-label="House brewed beers">
+
+          <!-- Row 1: cards 1–3 -->
+          <li class="card tap-card tap-list__item">
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: beer name, style, ABV, tasting note] -->
+            <div class="tap-card__tags">
+              <span class="pill">[Style]</span>
+              <span class="tap-card__abv">[ABV]%</span>
+            </div>
+            <h3 class="card__title">[Beer Name]</h3>
+            <p class="card__body">[Tasting note. Client to provide 2–3 lines.]</p>
+          </li>
+
+          <li class="card tap-card tap-list__item">
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: beer name, style, ABV, tasting note] -->
+            <div class="tap-card__tags">
+              <span class="pill">[Style]</span>
+              <span class="tap-card__abv">[ABV]%</span>
+            </div>
+            <h3 class="card__title">[Beer Name]</h3>
+            <p class="card__body">[Tasting note. Client to provide 2–3 lines.]</p>
+          </li>
+
+          <li class="card tap-card tap-list__item">
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: beer name, style, ABV, tasting note] -->
+            <div class="tap-card__tags">
+              <span class="pill">[Style]</span>
+              <span class="tap-card__abv">[ABV]%</span>
+            </div>
+            <h3 class="card__title">[Beer Name]</h3>
+            <p class="card__body">[Tasting note. Client to provide 2–3 lines.]</p>
+          </li>
+
+          <!-- Row 2: cards 4–6, shifted right on desktop -->
+          <li class="card tap-card tap-list__item tap-list__item--row2">
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: beer name, style, ABV, tasting note] -->
+            <div class="tap-card__tags">
+              <span class="pill">[Style]</span>
+              <span class="tap-card__abv">[ABV]%</span>
+            </div>
+            <h3 class="card__title">[Beer Name]</h3>
+            <p class="card__body">[Tasting note. Client to provide 2–3 lines.]</p>
+          </li>
+
+          <li class="card tap-card tap-list__item tap-list__item--row2">
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: beer name, style, ABV, tasting note] -->
+            <div class="tap-card__tags">
+              <span class="pill">[Style]</span>
+              <span class="tap-card__abv">[ABV]%</span>
+            </div>
+            <h3 class="card__title">[Beer Name]</h3>
+            <p class="card__body">[Tasting note. Client to provide 2–3 lines.]</p>
+          </li>
+
+          <li class="card tap-card tap-list__item tap-list__item--row2">
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: beer name, style, ABV, tasting note] -->
+            <div class="tap-card__tags">
+              <span class="pill">[Style]</span>
+              <span class="tap-card__abv">[ABV]%</span>
+            </div>
+            <h3 class="card__title">[Beer Name]</h3>
+            <p class="card__body">[Tasting note. Client to provide 2–3 lines.]</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         LOCAL CIDERS
+         ============================================================ -->
+    <section class="section section--parchment other-beverages" aria-labelledby="ciders-heading">
+      <div class="container">
+        <span class="eyebrow">Local Ciders</span>
+        <h2 id="ciders-heading">From the Region</h2>
+        <!-- COPY FLAG: [NEEDS CLIENT REVIEW: cider offerings — name, producer, ABV, brief description] -->
+        <ul class="beverage-cards" role="list">
+          <li class="card beverage-card">
+            <p class="card__meta">Cider · [ABV]%</p>
+            <h3 class="card__title">[Cider Name]</h3>
+            <p class="card__body">[Producer] — [Brief description. Client to provide.]</p>
+          </li>
+          <li class="card beverage-card">
+            <p class="card__meta">Cider · [ABV]%</p>
+            <h3 class="card__title">[Cider Name]</h3>
+            <p class="card__body">[Producer] — [Brief description. Client to provide.]</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         LOCAL WINE
+         ============================================================ -->
+    <section class="section section--parchment other-beverages" aria-labelledby="wine-heading">
+      <div class="container">
+        <span class="eyebrow">Local Wine</span>
+        <h2 id="wine-heading">Virginia Grown</h2>
+        <!-- COPY FLAG: [NEEDS CLIENT REVIEW: wine offerings — name, producer, varietal, brief description] -->
+        <ul class="beverage-cards" role="list">
+          <li class="card beverage-card">
+            <p class="card__meta">Wine · [Varietal]</p>
+            <h3 class="card__title">[Wine Name]</h3>
+            <p class="card__body">[Producer] — [Brief description. Client to provide.]</p>
+          </li>
+          <li class="card beverage-card">
+            <p class="card__meta">Wine · [Varietal]</p>
+            <h3 class="card__title">[Wine Name]</h3>
+            <p class="card__body">[Producer] — [Brief description. Client to provide.]</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CANNED COCKTAILS
+         ============================================================ -->
+    <section class="section section--parchment other-beverages" aria-labelledby="cocktails-heading">
+      <div class="container">
+        <span class="eyebrow">Canned Cocktails</span>
+        <h2 id="cocktails-heading">Something for Everyone</h2>
+        <!-- COPY FLAG: [NEEDS CLIENT REVIEW: canned cocktail offerings — brand, variety, ABV] -->
+        <ul class="beverage-cards" role="list">
+          <li class="card beverage-card">
+            <p class="card__meta">Canned Cocktail · [ABV]%</p>
+            <h3 class="card__title">[Brand — Variety]</h3>
+            <p class="card__body">[Brief description. Client to provide.]</p>
+          </li>
+          <li class="card beverage-card">
+            <p class="card__meta">Canned Cocktail · [ABV]%</p>
+            <h3 class="card__title">[Brand — Variety]</h3>
+            <p class="card__body">[Brief description. Client to provide.]</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEASONAL / ROTATING NOTE — Forest Floor Green
+         ============================================================ -->
+    <section class="section section--green seasonal-note" aria-labelledby="seasonal-heading">
+      <div class="container">
+        <h2 id="seasonal-heading" class="chalk-headline">Watch for What's Next</h2>
+        <p>We rotate. We experiment. We bring things back when people ask nicely enough. Follow @patchbrewingco on Instagram for new releases and tap list updates before they hit the website.</p>
+        <a
+          class="btn-primary"
+          href="https://www.instagram.com/patchbrewingco"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Follow Us on Instagram</a>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CLOSING CTA
+         ============================================================ -->
+    <section class="section section--parchment beer-closing-cta" aria-labelledby="beer-cta-heading">
+      <div class="container">
+        <h2 id="beer-cta-heading">Ready to Try One?</h2>
+        <p>The tap list is better in person. Come find us.</p>
+        <a class="btn-primary" href="../../pages/visit-us/visit-us.html">Plan Your Visit</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SITE FOOTER — 2-Deep Pages -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <!-- Upper: 3-column grid -->
+      <div class="footer__upper">
+        <div class="footer__grid">
+
+          <!-- Column 1: Visit -->
+          <div class="footer__col">
+            <p class="footer__col-title">Visit</p>
+            <ul class="footer__links" role="list">
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/visit-us/visit-us.html">Visit Us</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/events/events.html">Events</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/private-events/private-events.html">Private Events</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Explore -->
+          <div class="footer__col">
+            <p class="footer__col-title">Explore</p>
+            <ul class="footer__links" role="list">
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/beer/beer.html">Beer</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/menu/menu.html">Menu</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/about/about.html">About</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/contact/contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Connect -->
+          <div class="footer__col">
+            <p class="footer__col-title">Connect</p>
+            <p class="footer__tagline">Your neighborhood brewery, regardless of your current neighborhood.</p>
+            <ul class="footer__social-links" role="list">
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.facebook.com/Patchbrewingco" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on Facebook">Facebook</a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.instagram.com/patchbrewingco" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on Instagram">Instagram</a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.tiktok.com/@patchbrewingco" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on TikTok">TikTok</a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.tripadvisor.com/Restaurant_Review-g57936-d23871373-Reviews-Patch_Brewing_Company-Gordonsville_Virginia.html" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on TripAdvisor">TripAdvisor</a>
+              </li>
+            </ul>
+          </div>
+
+        </div><!-- /.footer__grid -->
+      </div><!-- /.footer__upper -->
+
+      <!-- Legal bar -->
+      <div class="footer__legal">
+        <p>&copy; <span id="copyright-year"></span> Patch Brewing Company. Gordonsville, Virginia.</p>
+      </div>
+
+    </div><!-- /.container -->
+  </footer>
+
+  <script src="../../global/nav.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+/*
+ * ============================================================
+ * Patch Brewing Company — Beer Page CSS (beer.css)
+ * Agent: UI/UX Designer (Agent 3) — Batch 1
+ * Date: 2026-03-15
+ * ============================================================
+ *
+ * Sections:
+ *   1. Page Hero
+ *   2. House Brews (amber section, irregular tap list grid)
+ *   3. Other Beverages (ciders, wine, cocktails)
+ *   4. Seasonal Note (green section)
+ *   5. Closing CTA
+ * ============================================================
+ */
+
+
+/* ============================================================
+   1. PAGE HERO
+   ============================================================ */
+
+.beer-hero {
+  position: relative;
+  min-height: var(--hero-min-height);
+  overflow: hidden;
+  display: block;
+}
+
+.beer-hero__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    to top,
+    rgba(var(--color-neutral-dark-rgb), 0.72) 0%,
+    rgba(var(--color-neutral-dark-rgb), 0.40) 45%,
+    rgba(var(--color-neutral-dark-rgb), 0.15) 80%,
+    transparent 100%
+  );
+}
+
+.beer-hero__content {
+  position: absolute;
+  bottom: 8%;
+  left: 5%;
+  right: 5%;
+  z-index: 2;
+}
+
+.beer-hero__content h1 {
+  font-family: var(--text-h1-font);
+  font-size: var(--text-h1-size);
+  font-weight: var(--text-h1-weight);
+  line-height: var(--text-h1-line-height);
+  letter-spacing: var(--text-h1-letter-spacing);
+  color: var(--color-neutral-light);
+  margin-bottom: var(--space-3);
+}
+
+.beer-hero__sub {
+  font-family: var(--font-body);
+  font-size: var(--text-body-lg-size);
+  font-style: italic;
+  line-height: 1.5;
+  color: rgba(var(--color-neutral-light-rgb), 0.88);
+}
+
+/* At 481px+ apply the asymmetric lower-left anchor */
+@media (min-width: 481px) {
+  .beer-hero__content {
+    left: 8%;
+    right: auto;
+    max-width: 580px;
+    bottom: 10%;
+  }
+}
+
+
+/* ============================================================
+   2. HOUSE BREWS — Amber section, irregular grid
+   Chalk-halo headline: applied on amber bg (subtle, per brand spec)
+   ============================================================ */
+
+/* Section header: the chalk-halo text-shadow technique from brand-guide.md
+   On amber bg, use a Charred Oak-toned halo rather than Parchment halo */
+.house-brews__headline {
+  color: var(--color-neutral-dark);
+  /* Chalk-halo adapted for amber bg: Charred Oak soft shadow */
+  text-shadow:
+    0 0 2px rgba(var(--color-neutral-dark-rgb), 0.20),
+    0 0 8px rgba(var(--color-neutral-dark-rgb), 0.08);
+}
+
+/* On amber bg, eyebrow uses Charred Oak (from global.css .section--amber .eyebrow rule) */
+
+.house-brews .section-intro--centered {
+  margin-bottom: var(--space-6);
+}
+
+/* ---- IRREGULAR TAP LIST GRID ----
+   Mobile: 1 column
+   Tablet (769–1023px): 2 columns, no offset
+   Desktop (1024px+): 3-col grid, row 2 offset right by ~16.666% + gap
+*/
+
+.tap-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Tap card: Parchment bg against amber section */
+.tap-card.card {
+  background-color: var(--color-neutral-light);
+  padding: var(--space-4);
+}
+
+.tap-card .card__title {
+  color: var(--color-text);
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.tap-card .card__body {
+  color: var(--color-text-muted);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+}
+
+/* Tag row: style pill + ABV */
+.tap-card__tags {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-1);
+}
+
+.tap-card__abv {
+  font-family: var(--font-body);
+  font-size: var(--text-small-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+/* Tablet: 2-col, no offset */
+@media (min-width: 769px) {
+  .tap-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop: irregular offset grid
+   Implementation: 4-column grid where col 1 acts as a spacer for row 2.
+   Row 1 items (1–3): columns 1–3 via explicit placement.
+   Row 2 items (4–6): columns 2–4 via explicit placement → row 2 reads shifted right.
+   This creates the visual offset of "half a card width" right — mirrors a chalkboard
+   menu where items are staggered for readability (per brand-guide.md).
+*/
+@media (min-width: 1024px) {
+  .tap-list {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-4);
+  }
+
+  /* Row 1: explicit placement cols 1–3 */
+  .tap-list .tap-list__item:nth-child(1) { grid-column: 1; grid-row: 1; }
+  .tap-list .tap-list__item:nth-child(2) { grid-column: 2; grid-row: 1; }
+  .tap-list .tap-list__item:nth-child(3) { grid-column: 3; grid-row: 1; }
+
+  /* Row 2: offset to cols 2–4 — shifted right by one column */
+  .tap-list .tap-list__item:nth-child(4) { grid-column: 2; grid-row: 2; }
+  .tap-list .tap-list__item:nth-child(5) { grid-column: 3; grid-row: 2; }
+  .tap-list .tap-list__item:nth-child(6) { grid-column: 4; grid-row: 2; }
+}
+
+
+/* ============================================================
+   3. OTHER BEVERAGES — Ciders, Wine, Cocktails
+   2-col card grid at desktop
+   ============================================================ */
+
+.other-beverages h2 {
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-5);
+  color: var(--color-text);
+}
+
+.beverage-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.beverage-card.card {
+  padding: var(--space-4);
+}
+
+.beverage-card .card__title {
+  margin-top: var(--space-1);
+  margin-bottom: var(--space-2);
+}
+
+.beverage-card .card__meta {
+  margin-bottom: 0;
+}
+
+.beverage-card .card__body {
+  color: var(--color-text-muted);
+}
+
+@media (min-width: 769px) {
+  .beverage-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* ============================================================
+   4. SEASONAL NOTE — Forest Floor Green
+   ============================================================ */
+
+.seasonal-note .container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.seasonal-note h2 {
+  color: var(--color-neutral-light);
+  margin: 0;
+}
+
+.seasonal-note p {
+  color: rgba(var(--color-neutral-light-rgb), 0.85);
+  max-width: 580px;
+}
+
+
+/* ============================================================
+   5. CLOSING CTA
+   ============================================================ */
+
+.beer-closing-cta .container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.beer-closing-cta h2 {
+  color: var(--color-text);
+  margin: 0;
+}
+
+.beer-closing-cta p {
+  color: var(--color-text-muted);
+  font-size: var(--text-body-lg-size);
+  max-width: 480px;
+}

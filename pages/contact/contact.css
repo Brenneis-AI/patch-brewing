@@ -1,0 +1,399 @@
+/*
+ * ============================================================
+ * Contact Page — contact.css
+ * Patch Brewing Company
+ * Generated: 2026-03-15
+ * Agent: UI/UX Designer (Agent 3) — Batch 3
+ *
+ * Brand variables sourced from: ../../global/brand.css
+ * Global base styles from: ../../global/global.css
+ * No inline styles. No max-width media queries. All breakpoints: min-width only.
+ * ============================================================
+ */
+
+
+/* ============================================================
+   HERO — Minimal Forest Floor Green utility hero
+   Per site-plan: "Contact is a utility page — no full-bleed photo needed"
+   ============================================================ */
+
+.contact-hero {
+  padding-top: calc(var(--space-7) + 64px);
+  padding-bottom: var(--space-7);
+}
+
+.contact-hero__headline {
+  color: var(--color-neutral-light);
+  margin-bottom: var(--space-2);
+  max-width: 480px;
+}
+
+.contact-hero__sub {
+  color: rgba(var(--color-neutral-light-rgb), 0.85);
+  max-width: 560px;
+}
+
+@media (min-width: 1024px) {
+  .contact-hero {
+    padding-top: calc(var(--space-8) + 72px);
+    padding-bottom: var(--space-8);
+  }
+}
+
+
+/* ============================================================
+   CONTACT INFO + SOCIAL — 2-column desktop
+   ============================================================ */
+
+.contact-info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+.contact-info-col h2,
+.contact-social-col h2 {
+  margin-bottom: var(--space-4);
+}
+
+/* Contact details list */
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  list-style: none;
+}
+
+.contact-detail-item {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: var(--space-2);
+  align-items: start;
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.contact-detail-item:last-child {
+  border-bottom: none;
+}
+
+.contact-detail-label {
+  font-family: var(--font-body);
+  font-size: var(--text-small-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+}
+
+.contact-detail-value {
+  font-family: var(--font-body);
+  font-size: var(--text-body-size);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+.contact-detail--placeholder {
+  font-style: italic;
+  color: var(--color-text-lighter);
+}
+
+.contact-address {
+  font-style: normal;
+}
+
+.contact-address-note {
+  font-size: var(--text-small-size);
+  color: var(--color-text-muted);
+}
+
+/* Social links column */
+.contact-social-intro {
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-4);
+}
+
+.social-cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  list-style: none;
+}
+
+.social-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  background-color: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-md);
+  box-shadow: var(--card-shadow);
+  text-decoration: none;
+  transition: border-color var(--transition-base),
+              box-shadow var(--transition-base),
+              transform var(--transition-hover);
+}
+
+.social-card:hover,
+.social-card:focus-visible {
+  border-color: var(--color-accent);
+  box-shadow: var(--card-shadow-hover);
+  transform: translateY(-1px);
+}
+
+.social-card:focus-visible {
+  outline: 3px solid var(--color-secondary);
+  outline-offset: 3px;
+}
+
+.social-card__platform {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: var(--weight-regular);
+  color: var(--color-text);
+  flex-shrink: 0;
+}
+
+.social-card__handle {
+  font-family: var(--font-body);
+  font-size: var(--text-small-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.04em;
+  color: var(--color-text-muted);
+  flex-grow: 1;
+}
+
+.social-card__arrow {
+  font-size: 18px;
+  color: var(--color-accent);
+  flex-shrink: 0;
+  transition: transform var(--transition-base);
+}
+
+.social-card:hover .social-card__arrow,
+.social-card:focus-visible .social-card__arrow {
+  transform: translateX(3px);
+}
+
+@media (min-width: 769px) {
+  .contact-info-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-7);
+    align-items: start;
+  }
+}
+
+@media (min-width: 1024px) {
+  .contact-info-grid {
+    grid-template-columns: 5fr 7fr;
+    gap: var(--space-8);
+  }
+}
+
+
+/* ============================================================
+   CONTACT FORM SECTION
+   ============================================================ */
+
+.contact-form-section {
+  border-top: 1px solid var(--color-border);
+}
+
+.contact-form-wrap {
+  max-width: 680px;
+}
+
+.contact-form-wrap h2 {
+  margin-bottom: var(--space-2);
+}
+
+.contact-form-intro {
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-5);
+}
+
+/* Success + error messages — hidden by default */
+.success-message,
+.error-message {
+  display: none;
+  padding: var(--space-3);
+  border-radius: var(--border-radius-md);
+  margin-bottom: var(--space-4);
+  font-family: var(--font-body);
+  font-size: var(--text-body-size);
+  line-height: 1.6;
+}
+
+.success-message.is-visible {
+  display: block;
+  background-color: rgba(45, 74, 42, 0.08);
+  border: 1px solid var(--color-primary);
+  color: var(--color-primary);
+}
+
+.success-message.is-visible a {
+  color: var(--color-primary);
+  font-weight: var(--weight-semibold);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.error-message.is-visible {
+  display: block;
+  background-color: rgba(192, 57, 43, 0.06);
+  border: 1px solid var(--color-error);
+  color: var(--color-error);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+/* Two-column row: Name + Email side by side at desktop */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3);
+}
+
+@media (min-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3);
+  }
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.form-label {
+  font-family: var(--font-body);
+  font-size: var(--text-small-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text);
+}
+
+.form-required {
+  color: var(--color-error);
+  margin-left: 2px;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 12px var(--space-2);
+  background-color: var(--color-neutral-light);
+  border: 1px solid var(--color-input-border);
+  border-radius: var(--border-radius-sm);
+  font-family: var(--font-body);
+  font-size: var(--text-body-size);
+  color: var(--color-text);
+  line-height: 1.5;
+  transition: border-color var(--transition-base),
+              box-shadow var(--transition-base);
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: var(--color-text-lighter);
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(var(--color-primary-rgb), 0.12);
+}
+
+/* Select: custom caret */
+.form-select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%235C4A30' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 40px;
+  cursor: pointer;
+}
+
+.form-select option[value=""][disabled] {
+  color: var(--color-text-lighter);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+/* Inline copy placeholder spans within error messages */
+.copy-placeholder {
+  font-style: italic;
+  color: var(--color-text-lighter);
+  background-color: rgba(var(--color-secondary-rgb), 0.1);
+  padding: 1px 4px;
+  border-radius: 2px;
+  font-size: 0.9em;
+}
+
+.contact-form__submit {
+  align-self: flex-start;
+  margin-top: var(--space-2);
+}
+
+
+/* ============================================================
+   BUSINESS HOURS — CONDENSED (Forest Floor Green background)
+   ============================================================ */
+
+.hours-condensed-section {
+  color: var(--color-neutral-light);
+}
+
+.hours-condensed-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  align-items: flex-start;
+}
+
+.hours-condensed-copy h2 {
+  color: var(--color-neutral-light);
+  margin-bottom: var(--space-2);
+}
+
+.hours-condensed-placeholder {
+  color: rgba(var(--color-neutral-light-rgb), 0.7);
+  font-style: italic;
+}
+
+.hours-link {
+  white-space: nowrap;
+}
+
+@media (min-width: 769px) {
+  .hours-condensed-grid {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-6);
+  }
+
+  .hours-condensed-copy {
+    flex: 1;
+  }
+
+  .hours-condensed-cta {
+    flex-shrink: 0;
+  }
+}

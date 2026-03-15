@@ -1,0 +1,372 @@
+/*
+ * ============================================================
+ * Visit Us Page — visit-us.css
+ * Patch Brewing Company
+ * Generated: 2026-03-15
+ * Agent: UI/UX Designer (Agent 3) — Batch 3
+ *
+ * Brand variables sourced from: ../../global/brand.css
+ * Global base styles from: ../../global/global.css
+ * No inline styles. No max-width media queries. All breakpoints: min-width only.
+ * ============================================================
+ */
+
+
+/* ============================================================
+   HERO — Visit Us
+   Inherits .hero and .hero--full-bleed from global.css
+   Page-specific: lower-left text anchor, gradient scrim
+   ============================================================ */
+
+.visit-hero {
+  min-height: 72vh;
+}
+
+.visit-hero__content {
+  padding-bottom: var(--space-7);
+}
+
+.visit-hero__content h1 {
+  max-width: 560px;
+  margin-bottom: var(--space-2);
+}
+
+.visit-hero__content .body-large {
+  max-width: 560px;
+  color: rgba(var(--color-neutral-light-rgb), 0.9);
+}
+
+@media (min-width: 769px) {
+  .visit-hero {
+    min-height: 80vh;
+  }
+
+  .visit-hero__content {
+    padding-bottom: var(--space-8);
+  }
+}
+
+
+/* ============================================================
+   HOURS SECTION
+   ============================================================ */
+
+.hours-table-wrap {
+  max-width: 540px;
+  margin-bottom: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+}
+
+.hours-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.hours-row td {
+  padding: var(--space-2) var(--space-3);
+  font-family: var(--font-body);
+  font-size: var(--text-body-size);
+  color: var(--color-text);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.hours-row:last-child td {
+  border-bottom: none;
+}
+
+/* Alternating row tint — Parchment base + slight warm tint for alt rows */
+.hours-row--alt td {
+  background-color: rgba(var(--color-neutral-dark-rgb), 0.03);
+}
+
+.hours-day {
+  font-weight: var(--weight-semibold);
+  width: 40%;
+}
+
+.hours-time {
+  color: var(--color-text-muted);
+}
+
+.hours-placeholder {
+  font-style: italic;
+  color: var(--color-text-lighter);
+  font-size: var(--text-small-size);
+}
+
+.hours-note {
+  font-size: var(--text-small-size);
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+@media (min-width: 769px) {
+  .hours-table-wrap {
+    max-width: 480px;
+  }
+}
+
+
+/* ============================================================
+   LOCATION SECTION
+   2-column layout at desktop: info left, map right
+   ============================================================ */
+
+.location-section {
+  border-top: 1px solid var(--color-border);
+}
+
+.location-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+.location-info h2 {
+  margin-bottom: var(--space-3);
+}
+
+.location-address {
+  font-style: normal;
+  font-family: var(--font-body);
+  font-size: var(--text-body-size);
+  line-height: 1.7;
+  color: var(--color-text);
+  margin-bottom: var(--space-3);
+}
+
+.address-placeholder {
+  font-style: italic;
+  color: var(--color-text-lighter);
+}
+
+.location-directions {
+  margin-bottom: var(--space-3);
+}
+
+.location-parking {
+  font-size: var(--text-body-size);
+  color: var(--color-text-muted);
+}
+
+/* Inline copy placeholders — visible in preview, replaced before go-live */
+.copy-placeholder {
+  font-style: italic;
+  color: var(--color-text-lighter);
+  background-color: rgba(var(--color-secondary-rgb), 0.1);
+  padding: 1px 4px;
+  border-radius: 2px;
+  font-size: 0.9em;
+}
+
+/* Map embed placeholder */
+.map-placeholder {
+  width: 100%;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-border);
+  border-radius: var(--border-radius-md);
+  border: 2px dashed rgba(var(--color-neutral-dark-rgb), 0.15);
+}
+
+.map-placeholder__label {
+  font-family: var(--font-body);
+  font-size: var(--text-small-size);
+  color: var(--color-text-muted);
+  text-align: center;
+  padding: var(--space-3);
+}
+
+/* Actual Google Maps iframe (applied once embed is installed) */
+.map-embed iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+  border: none;
+  border-radius: var(--border-radius-md);
+  display: block;
+}
+
+@media (min-width: 769px) {
+  .location-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-6);
+    align-items: start;
+  }
+
+  .map-placeholder {
+    min-height: 380px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .location-grid {
+    grid-template-columns: 5fr 7fr;
+    gap: var(--space-7);
+  }
+}
+
+
+/* ============================================================
+   FAQ SECTION
+   Static Q&A layout — no accordion, just bold Q + paragraph A
+   ============================================================ */
+
+.faq-section {
+  border-top: 1px solid var(--color-border);
+}
+
+.faq-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+  max-width: 800px;
+}
+
+.faq-item {
+  border-left: 3px solid var(--color-secondary);
+  padding-left: var(--space-3);
+}
+
+.faq-question {
+  font-family: var(--font-body);
+  font-size: var(--text-body-size);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text);
+  margin-bottom: var(--space-1);
+  line-height: 1.4;
+}
+
+.faq-answer {
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.faq-link {
+  color: var(--color-accent);
+  font-weight: var(--weight-semibold);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color var(--transition-base);
+}
+
+.faq-link:hover,
+.faq-link:focus-visible {
+  color: var(--color-primary);
+}
+
+.faq-link:focus-visible {
+  outline: 3px solid var(--color-secondary);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@media (min-width: 769px) {
+  .faq-list {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-4) var(--space-6);
+  }
+}
+
+
+/* ============================================================
+   DOG POLICY SECTION — Forest Floor Green background
+   ============================================================ */
+
+.dog-section {
+  color: var(--color-neutral-light);
+}
+
+.dog-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+  align-items: center;
+}
+
+.dog-copy h2 {
+  color: var(--color-neutral-light);
+  margin-bottom: var(--space-3);
+}
+
+.dog-copy p {
+  color: rgba(var(--color-neutral-light-rgb), 0.85);
+  margin-bottom: var(--space-3);
+}
+
+.dog-copy p:last-child {
+  margin-bottom: 0;
+}
+
+/* Dog icon wrapper */
+.dog-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.dog-icon-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.dog-icon {
+  width: 120px;
+  height: 120px;
+  color: rgba(var(--color-neutral-light-rgb), 0.25);
+  display: block;
+}
+
+.dog-icon-label {
+  font-family: var(--font-body);
+  font-size: var(--text-small-size);
+  color: rgba(var(--color-neutral-light-rgb), 0.55);
+  text-align: center;
+  max-width: 220px;
+  line-height: 1.5;
+  font-style: italic;
+}
+
+@media (min-width: 769px) {
+  .dog-grid {
+    grid-template-columns: 2fr 1fr;
+    gap: var(--space-7);
+  }
+
+  .dog-icon {
+    width: 160px;
+    height: 160px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .dog-grid {
+    grid-template-columns: 3fr 1fr;
+  }
+}
+
+
+/* ============================================================
+   CLOSING CTA SECTION
+   ============================================================ */
+
+.cta-closing {
+  border-top: 1px solid var(--color-border);
+}
+
+.cta-closing h2 {
+  margin-bottom: var(--space-3);
+}
+
+.cta-closing__sub {
+  color: var(--color-text-muted);
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: var(--space-4);
+}

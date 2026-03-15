@@ -1,0 +1,282 @@
+/*
+ * ============================================================
+ * Patch Brewing Company — About Page CSS (about.css)
+ * Agent: UI/UX Designer (Agent 3) — Batch 1
+ * Date: 2026-03-15
+ * ============================================================
+ *
+ * Sections:
+ *   1. Page Hero
+ *   2. Story Section (visual break image)
+ *   3. Property Cards (3-col grid)
+ *   4. Beer Section
+ *   5. Team Section
+ *   6. Closing CTA
+ * ============================================================
+ */
+
+
+/* ============================================================
+   1. PAGE HERO
+   Full-bleed, text anchored lower-left (matches home asymmetry)
+   Uses --overlay-dark-72 for text-heavy hero panel
+   ============================================================ */
+
+.about-hero {
+  position: relative;
+  min-height: var(--hero-min-height);
+  overflow: hidden;
+  display: block;
+}
+
+.about-hero__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    to top,
+    rgba(var(--color-neutral-dark-rgb), 0.72) 0%,
+    rgba(var(--color-neutral-dark-rgb), 0.40) 45%,
+    rgba(var(--color-neutral-dark-rgb), 0.15) 80%,
+    transparent 100%
+  );
+}
+
+.about-hero__content {
+  position: absolute;
+  bottom: 8%;
+  left: 5%;
+  right: 5%;
+  z-index: 2;
+}
+
+.about-hero__content h1 {
+  font-family: var(--text-h1-font);
+  font-size: var(--text-h1-size);
+  font-weight: var(--text-h1-weight);
+  line-height: var(--text-h1-line-height);
+  letter-spacing: var(--text-h1-letter-spacing);
+  color: var(--color-neutral-light);
+  margin-bottom: var(--space-3);
+}
+
+.about-hero__sub {
+  font-family: var(--font-body);
+  font-size: var(--text-body-lg-size);
+  font-style: italic;
+  line-height: 1.5;
+  color: rgba(var(--color-neutral-light-rgb), 0.88);
+}
+
+/* At 481px+ apply the asymmetric lower-left anchor */
+@media (min-width: 481px) {
+  .about-hero__content {
+    left: 8%;
+    right: auto;
+    max-width: 580px;
+    bottom: 10%;
+  }
+}
+
+
+/* ============================================================
+   2. STORY SECTION — Visual break image
+   ============================================================ */
+
+.story-section h2 {
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-4);
+  color: var(--color-text);
+}
+
+.story-section p {
+  max-width: 700px;
+  color: var(--color-text);
+}
+
+.story-section .container > p + p {
+  margin-top: var(--space-3);
+}
+
+/* Visual break image — bleeds to full width, sits between paragraphs */
+.story-section__image-break {
+  margin: var(--space-6) 0;
+  width: 100%;
+  overflow: hidden;
+  max-height: 440px;
+}
+
+.story-section__image-break img {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  object-position: center 50%;
+  display: block;
+}
+
+@media (min-width: 1024px) {
+  .story-section__image-break {
+    max-height: 520px;
+  }
+
+  .story-section__image-break img {
+    height: 520px;
+  }
+}
+
+
+/* ============================================================
+   3. PROPERTY CARDS — 3-col grid (desktop), 2-col (tablet), 1-col (mobile)
+   ============================================================ */
+
+.property-section h2 {
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-3);
+  color: var(--color-text);
+}
+
+.property-section__intro {
+  max-width: 640px;
+  color: var(--color-text);
+  margin-bottom: var(--space-6);
+}
+
+.property-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.property-card {
+  padding: 0; /* remove default card padding — image is flush to card top */
+  overflow: hidden;
+}
+
+.property-card__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  /* Flush to card top — card padding does not apply to image */
+  border-radius: var(--border-radius-sm) var(--border-radius-sm) 0 0;
+  display: block;
+}
+
+.property-card__body {
+  padding: var(--space-3);
+}
+
+.property-card .card__title {
+  margin-bottom: var(--space-2);
+}
+
+.property-card .card__body {
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  color: var(--color-text-muted);
+}
+
+/* Inline link within card body */
+.about-inline-link {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  font-weight: var(--weight-semibold);
+  transition: color var(--transition-base);
+}
+
+.about-inline-link:hover,
+.about-inline-link:focus-visible {
+  color: var(--color-secondary);
+}
+
+.about-inline-link:focus-visible {
+  outline: 2px solid var(--color-secondary);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Tablet: 2-col */
+@media (min-width: 769px) {
+  .property-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop: 3-col */
+@media (min-width: 1024px) {
+  .property-cards {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-5);
+  }
+}
+
+
+/* ============================================================
+   4. BEER SECTION — Simple copy + CTA block
+   ============================================================ */
+
+.beer-section__inner {
+  max-width: 640px;
+}
+
+.beer-section h2 {
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-4);
+  color: var(--color-text);
+}
+
+.beer-section p {
+  color: var(--color-text);
+}
+
+.beer-section p + p {
+  margin-top: var(--space-3);
+}
+
+.beer-section .btn-primary {
+  margin-top: var(--space-4);
+  display: inline-block;
+}
+
+
+/* ============================================================
+   5. TEAM SECTION — Placeholder treatment
+   ============================================================ */
+
+.team-section h2 {
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-4);
+  color: var(--color-text);
+}
+
+.team-section__placeholder {
+  color: var(--color-text-lighter);
+  font-style: italic;
+  max-width: 480px;
+}
+
+
+/* ============================================================
+   6. CLOSING CTA — Forest Floor Green
+   ============================================================ */
+
+.about-cta .container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.about-cta h2 {
+  color: var(--color-neutral-light);
+  margin: 0;
+}
+
+.about-cta p {
+  color: rgba(var(--color-neutral-light-rgb), 0.85);
+  font-size: var(--text-body-lg-size);
+  max-width: 480px;
+}

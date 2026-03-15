@@ -1,0 +1,388 @@
+/*
+ * ============================================================
+ * Patch Brewing Company — Home Page CSS (index.css)
+ * Agent: UI/UX Designer (Agent 3) — Batch 1
+ * Date: 2026-03-15
+ * ============================================================
+ *
+ * Sections:
+ *   1. Hero
+ *   2. Amenities Strip
+ *   3. About Patch (2-col layout, stat callout)
+ *   4. Events Preview
+ *   5. Beer Callout (amber section)
+ *   6. Success Vision (cinematic image)
+ *   7. Private Events CTA (green section, 2-col)
+ * ============================================================
+ */
+
+
+/* ============================================================
+   1. HERO
+   Layout: full-bleed, text anchored lower-left (brand spec)
+   min-height: 92vh — lets below-fold peek up (from brand.css var)
+   ============================================================ */
+
+.home-hero {
+  position: relative;
+  min-height: var(--hero-min-height);
+  overflow: hidden;
+  display: block; /* override hero flex — we use absolute positioning for text */
+}
+
+.home-hero__content {
+  position: absolute;
+  bottom: 8%;
+  left: 5%;
+  right: 5%;
+  z-index: 2;
+  color: var(--color-neutral-light);
+}
+
+.home-hero__content h1 {
+  font-size: var(--text-h1-size);
+  font-weight: var(--text-h1-weight);
+  line-height: var(--text-h1-line-height);
+  letter-spacing: var(--text-h1-letter-spacing);
+  font-family: var(--text-h1-font);
+  color: var(--color-neutral-light);
+  margin-bottom: var(--space-3);
+}
+
+.home-hero__sub {
+  font-family: var(--font-body);
+  font-size: var(--text-body-lg-size);
+  font-style: italic;
+  line-height: 1.5;
+  color: rgba(var(--color-neutral-light-rgb), 0.88);
+  margin-bottom: var(--space-4);
+}
+
+/* Mobile-first: hero text is already full-width constrained by left/right on small screens.
+   At 480px+ we apply the asymmetric anchor with max-width cap. */
+@media (min-width: 481px) {
+  .home-hero__content {
+    left: 8%;
+    right: auto;
+    max-width: 600px;
+    bottom: 10%;
+  }
+}
+
+
+/* ============================================================
+   2. AMENITIES STRIP
+   Horizontal row of 5 tiles, Forest Floor Green bg
+   ============================================================ */
+
+.amenities-strip__list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4) var(--space-3);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.amenities-strip__item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-1);
+}
+
+.amenities-strip__icon {
+  font-size: 28px;
+  line-height: 1;
+  display: block;
+  margin-bottom: var(--space-1);
+}
+
+.amenities-strip__label {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: var(--weight-black);
+  color: var(--color-neutral-light);
+  line-height: 1.15;
+}
+
+.amenities-strip__desc {
+  font-family: var(--font-body);
+  font-size: var(--text-small-size);
+  line-height: 1.5;
+  color: rgba(var(--color-neutral-light-rgb), 0.75);
+}
+
+/* Tablet: 3-across */
+@media (min-width: 769px) {
+  .amenities-strip__list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-5) var(--space-4);
+  }
+}
+
+/* Desktop: all 5 in a single row */
+@media (min-width: 1024px) {
+  .amenities-strip__list {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0 var(--space-4);
+  }
+}
+
+
+/* ============================================================
+   3. ABOUT PATCH — 2-col desktop, stat callout visual break
+   ============================================================ */
+
+.about-patch__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+.about-patch__text h2 {
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-4);
+  color: var(--color-text);
+}
+
+.about-patch__text p {
+  color: var(--color-text);
+}
+
+.about-patch__text .btn-primary {
+  margin-top: var(--space-4);
+  display: inline-block;
+}
+
+/* Stat callout — the visual break between paragraphs and CTA */
+.stat-callout {
+  padding: var(--space-4) 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  margin: var(--space-4) 0;
+  text-align: center;
+}
+
+.stat-callout__figure {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 8vw, 80px);
+  font-weight: var(--weight-black);
+  line-height: 1;
+  color: var(--color-secondary);
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-1);
+}
+
+.stat-callout__sub {
+  font-family: var(--font-body);
+  font-size: var(--text-body-lg-size);
+  font-style: italic;
+  color: var(--color-text-muted);
+  line-height: 1.4;
+}
+
+/* About image */
+.about-patch__image img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--border-radius-md);
+  object-fit: cover;
+  display: block;
+}
+
+/* Desktop: 2-col, text left, image right */
+@media (min-width: 1024px) {
+  .about-patch__grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: var(--space-8);
+  }
+
+  .about-patch__image img {
+    aspect-ratio: 3 / 2;
+    height: auto;
+  }
+}
+
+
+/* ============================================================
+   4. EVENTS PREVIEW
+   Simple, no heavy layout — just copy and CTA
+   ============================================================ */
+
+.events-preview .section-intro {
+  margin-bottom: var(--space-3);
+}
+
+.events-preview p {
+  max-width: 640px;
+  color: var(--color-text);
+}
+
+
+/* ============================================================
+   5. BEER CALLOUT — Harvest Amber section
+   Background set in HTML via .section--amber
+   Cards: Parchment bg against amber
+   ============================================================ */
+
+.beer-callout .section-intro--centered h2 {
+  color: var(--color-neutral-dark);
+}
+
+.beer-callout .section-intro--centered p {
+  color: var(--color-neutral-dark);
+  opacity: 0.85;
+}
+
+.beer-callout__cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Amber-section card overrides — cards need Parchment bg against amber background */
+.beer-callout__card.card {
+  background-color: var(--color-neutral-light);
+  padding: var(--space-4);
+}
+
+.beer-callout__card .card__title {
+  color: var(--color-text);
+}
+
+.beer-callout__card .card__meta {
+  color: var(--color-text-muted);
+}
+
+.beer-callout__card .card__body {
+  color: var(--color-text-muted);
+}
+
+/* Beer callout primary button: on amber bg, use dark fill for contrast */
+.beer-callout__btn {
+  background-color: var(--color-neutral-dark);
+  border-color: var(--color-neutral-dark);
+  color: var(--color-neutral-light);
+}
+
+.beer-callout__btn:hover,
+.beer-callout__btn:focus-visible {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-neutral-light);
+}
+
+@media (min-width: 769px) {
+  .beer-callout__cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .beer-callout__cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+
+/* ============================================================
+   6. SUCCESS VISION — Photography-driven, cinematic
+   Full-width image as visual break between paragraphs
+   ============================================================ */
+
+.success-vision h2 {
+  margin-bottom: var(--space-4);
+  color: var(--color-text);
+}
+
+.success-vision p {
+  max-width: 720px;
+  color: var(--color-text);
+}
+
+.success-vision .container > p + p {
+  margin-top: var(--space-3);
+}
+
+.success-vision__image-wrap {
+  margin: var(--space-6) 0;
+  width: 100%;
+  overflow: hidden;
+  max-height: 520px;
+}
+
+.success-vision__image-wrap img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  object-position: center 40%;
+  display: block;
+}
+
+.success-vision__closing {
+  margin-top: var(--space-4);
+  font-size: var(--text-body-lg-size);
+  font-style: italic;
+  color: var(--color-text-muted);
+  max-width: 680px;
+  line-height: 1.6;
+}
+
+@media (min-width: 1024px) {
+  .success-vision__image-wrap {
+    max-height: 600px;
+  }
+
+  .success-vision__image-wrap img {
+    height: 600px;
+  }
+}
+
+
+/* ============================================================
+   7. PRIVATE EVENTS CTA — Forest Floor Green, 2-col
+   ============================================================ */
+
+.private-events-cta__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+.private-events-cta__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.private-events-cta__text h2 {
+  color: var(--color-neutral-light);
+  margin: 0;
+}
+
+.private-events-cta__text p {
+  color: rgba(var(--color-neutral-light-rgb), 0.85);
+}
+
+.private-events-cta__image img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--border-radius-md);
+  object-fit: cover;
+  display: block;
+  aspect-ratio: 16 / 9;
+}
+
+/* Desktop: 2-col, text left, image right */
+@media (min-width: 1024px) {
+  .private-events-cta__grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: var(--space-8);
+  }
+}

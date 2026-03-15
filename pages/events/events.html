@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upcoming Events &amp; Live Music | Patch Brewing Co.</title>
+  <meta name="description" content="Live music Fridays and Saturdays, karaoke every Thursday, and seasonal festivals. See what's coming up at Patch Brewing in Gordonsville, VA.">
+  <link rel="stylesheet" href="../../global/global.css">
+  <link rel="stylesheet" href="events.css">
+
+  <!-- SCHEMA TODO (before go-live): add individual Event JSON-LD blocks for upcoming events — each event needs name, startDate, endDate (or duration), eventStatus, location, and organizer. This page's static schema covers the EventVenue only. Individual events should be added as the calendar is updated. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "EventVenue",
+        "@id": "#eventVenue",
+        "name": "Patch Brewing Company",
+        "description": "14-acre craft brewery event venue in Gordonsville, VA hosting live music, karaoke, festivals, and private events.",
+        "url": "https://www.patchbrewingco.com/events",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Gordonsville",
+          "addressRegion": "VA",
+          "addressCountry": "US"
+        },
+        "containedInPlace": {"@id": "#business"}
+      },
+      {
+        "@type": "WebPage",
+        "url": "https://www.patchbrewingco.com/events",
+        "name": "Upcoming Events & Live Music | Patch Brewing Co.",
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.patchbrewingco.com"},
+            {"@type": "ListItem", "position": 2, "name": "Events", "item": "https://www.patchbrewingco.com/events"}
+          ]
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- SITE HEADER — 2-Deep Pages (e.g., pages/events/events.html) -->
+  <!-- nav-overlay is injected by nav.js — do not include as a static HTML element -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+
+      <!-- Logo -->
+      <a class="nav__logo" href="../../index.html" aria-label="Patch Brewing Co. — Home">
+        PATCH BREWING CO.
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav__links" role="list">
+        <li class="nav__item"><a class="nav__link" href="../../pages/about/about.html">About</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/beer/beer.html">Beer</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/menu/menu.html">Menu</a></li>
+        <li class="nav__item"><a class="nav__link" aria-current="page" href="../../pages/events/events.html">Events</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/private-events/private-events.html">Private Events</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/visit-us/visit-us.html">Visit Us</a></li>
+        <li class="nav__item"><a class="nav__link" href="../../pages/contact/contact.html">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger Toggle (mobile) -->
+      <button
+        class="nav__toggle"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <!-- Mobile Nav Panel -->
+      <div class="nav__mobile-menu" id="mobile-menu" aria-hidden="true">
+        <ul class="nav__mobile-links" role="list">
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/about/about.html">About</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/beer/beer.html">Beer</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/menu/menu.html">Menu</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" aria-current="page" href="../../pages/events/events.html">Events</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/private-events/private-events.html">Private Events</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/visit-us/visit-us.html">Visit Us</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="../../pages/contact/contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO
+         ============================================================ -->
+    <section class="hero hero--full-bleed events-hero" aria-label="Page hero">
+      <img
+        class="hero__bg"
+        src="https://images.unsplash.com/photo-1619229665486-19f7ee2987a5?w=1600&q=85"
+        alt="Large outdoor crowd watching a live music performance on a sunny day"
+        width="1600"
+        height="900"
+        loading="eager"
+      >
+      <div class="hero__scrim"></div>
+      <div class="hero__content container">
+        <h1>What&rsquo;s Happening at Patch</h1>
+        <p class="hero__sub body-large">Live music, karaoke, festivals, and things we haven&rsquo;t announced yet. Check back.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         UPCOMING EVENTS
+         ============================================================ -->
+    <section class="section section--parchment" id="upcoming-events" aria-labelledby="upcoming-heading">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">Upcoming Events</span>
+          <h2 id="upcoming-heading">On the Calendar</h2>
+        </div>
+
+        <!-- COPY FLAG: [NEEDS CLIENT REVIEW: event listings — name, date, time, description, ticket/RSVP link] -->
+        <ul class="events-grid" role="list">
+
+          <li class="card event-card">
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: event listings — name, date, time, description, ticket/RSVP link] -->
+            <p class="event-card__date card__meta">[NEEDS CLIENT REVIEW: Date &amp; Time]</p>
+            <h3 class="card__title event-card__title">[NEEDS CLIENT REVIEW: Event Name]</h3>
+            <p class="card__body">[NEEDS CLIENT REVIEW: Event description — who is performing or what is happening, any ticket or RSVP information]</p>
+          </li>
+
+          <li class="card event-card">
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: event listings — name, date, time, description, ticket/RSVP link] -->
+            <p class="event-card__date card__meta">[NEEDS CLIENT REVIEW: Date &amp; Time]</p>
+            <h3 class="card__title event-card__title">[NEEDS CLIENT REVIEW: Event Name]</h3>
+            <p class="card__body">[NEEDS CLIENT REVIEW: Event description — who is performing or what is happening, any ticket or RSVP information]</p>
+          </li>
+
+          <li class="card event-card">
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: event listings — name, date, time, description, ticket/RSVP link] -->
+            <p class="event-card__date card__meta">[NEEDS CLIENT REVIEW: Date &amp; Time]</p>
+            <h3 class="card__title event-card__title">[NEEDS CLIENT REVIEW: Event Name]</h3>
+            <p class="card__body">[NEEDS CLIENT REVIEW: Event description — who is performing or what is happening, any ticket or RSVP information]</p>
+          </li>
+
+        </ul>
+
+        <p class="events-social-note">Events are updated weekly. If something isn&rsquo;t on here yet, check our Instagram or Facebook &mdash; <a class="events-social-link" href="https://www.instagram.com/patchbrewingco" target="_blank" rel="noopener noreferrer">@patchbrewingco</a>.</p>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         RECURRING EVENTS — THE REGULAR SCHEDULE
+         ============================================================ -->
+    <section class="section section--parchment recurring-section" id="recurring-events" aria-labelledby="recurring-heading">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">Every Week</span>
+          <h2 id="recurring-heading">The Regular Schedule</h2>
+          <p>Some things happen every week. Mark them now.</p>
+        </div>
+
+        <ul class="recurring-grid" role="list">
+
+          <!-- Live Music -->
+          <li class="recurring-card">
+            <div class="recurring-card__day" aria-label="Live Music schedule">
+              <span class="recurring-card__dayline">Friday</span>
+              <span class="recurring-card__dayline recurring-card__dayline--amp">&amp;</span>
+              <span class="recurring-card__dayline">Saturday</span>
+            </div>
+            <div class="recurring-card__content">
+              <h3 class="recurring-card__title">Live Music</h3>
+              <p class="recurring-card__desc">Local and regional acts on the outdoor stage. No two sets alike.</p>
+            </div>
+          </li>
+
+          <!-- Karaoke -->
+          <li class="recurring-card">
+            <div class="recurring-card__day" aria-label="Karaoke schedule">
+              <span class="recurring-card__dayline">Every</span>
+              <span class="recurring-card__dayline">Thursday</span>
+            </div>
+            <div class="recurring-card__content">
+              <h3 class="recurring-card__title">Karaoke</h3>
+              <p class="recurring-card__desc">The mic is open. You know what you&rsquo;re doing.</p>
+            </div>
+          </li>
+
+          <!-- Acoustic Sunday Sessions -->
+          <li class="recurring-card">
+            <div class="recurring-card__day" aria-label="Acoustic Sunday Sessions schedule">
+              <span class="recurring-card__dayline">Alternating</span>
+              <span class="recurring-card__dayline">Sundays</span>
+            </div>
+            <div class="recurring-card__content">
+              <h3 class="recurring-card__title">Acoustic Sunday Sessions</h3>
+              <p class="recurring-card__desc">Quieter, lower-key, still good.</p>
+              <!-- COPY FLAG: [NEEDS CLIENT REVIEW: confirm which Sundays and start time] -->
+              <p class="recurring-card__note text-small text-muted">[NEEDS CLIENT REVIEW: confirm which Sundays and start time]</p>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PRIVATE EVENTS CTA — FOREST FLOOR GREEN
+         ============================================================ -->
+    <section class="section section--green events-cta" aria-label="Private events callout">
+      <div class="container events-cta__inner">
+        <div class="events-cta__copy">
+          <span class="eyebrow">Private Events</span>
+          <h2 class="text-parchment">Planning Something Bigger?</h2>
+          <p class="events-cta__body text-parchment">Rent the pavilion, buy out the taproom, or book the lounge. 14 acres for your occasion, your guest list, and your budget.</p>
+          <a class="btn-primary" href="../../pages/private-events/private-events.html">Reserve Your Space</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SITE FOOTER — 2-Deep Pages -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer__upper">
+        <div class="footer__grid">
+
+          <div class="footer__col">
+            <p class="footer__col-title">Visit</p>
+            <ul class="footer__links" role="list">
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/visit-us/visit-us.html">Visit Us</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/events/events.html">Events</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/private-events/private-events.html">Private Events</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <p class="footer__col-title">Explore</p>
+            <ul class="footer__links" role="list">
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/beer/beer.html">Beer</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/menu/menu.html">Menu</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/about/about.html">About</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="../../pages/contact/contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <p class="footer__col-title">Connect</p>
+            <p class="footer__tagline">Your neighborhood brewery, regardless of your current neighborhood.</p>
+            <ul class="footer__social-links" role="list">
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.facebook.com/Patchbrewingco" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on Facebook">Facebook</a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.instagram.com/patchbrewingco" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on Instagram">Instagram</a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.tiktok.com/@patchbrewingco" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on TikTok">TikTok</a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.tripadvisor.com/Restaurant_Review-g57936-d23871373-Reviews-Patch_Brewing_Company-Gordonsville_Virginia.html" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on TripAdvisor">TripAdvisor</a>
+              </li>
+            </ul>
+          </div>
+
+        </div><!-- /.footer__grid -->
+      </div><!-- /.footer__upper -->
+
+      <div class="footer__legal">
+        <p>&copy; <span id="copyright-year"></span> Patch Brewing Company. Gordonsville, Virginia.</p>
+      </div>
+
+    </div><!-- /.container -->
+  </footer>
+
+  <script src="../../global/nav.js" defer></script>
+
+</body>
+</html>

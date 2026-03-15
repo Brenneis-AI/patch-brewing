@@ -1,0 +1,237 @@
+/* ============================================================
+   Patch Brewing Company — Brand Variables
+   Generated: 2026-03-15
+   Agent: Brand Agent
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Coustard:wght@400;900&family=Lora:ital,wght@0,400;0,600;1,400;1,600&display=swap');
+
+/* ============================================================
+   COLOR PALETTE
+   ============================================================ */
+
+:root {
+
+  /* --- Primary: Forest Floor Green --- */
+  --color-primary:        #2D4A2A;
+  --color-primary-rgb:    45, 74, 42;
+
+  /* --- Secondary: Harvest Amber --- */
+  --color-secondary:      #C8882A;
+  --color-secondary-rgb:  200, 136, 42;
+
+  /* --- Neutral Dark: Charred Oak --- */
+  --color-neutral-dark:   #1A1208;
+  --color-neutral-dark-rgb: 26, 18, 8;
+
+  /* --- Neutral Light: Parchment --- */
+  --color-neutral-light:  #F4EDD8;
+  --color-neutral-light-rgb: 244, 237, 216;
+
+  /* --- Accent: Saddle Copper --- */
+  --color-accent:         #8B5E3C;
+  --color-accent-rgb:     139, 94, 60;
+
+  /* --- Semantic Aliases --- */
+  --color-text:           #1A1208;   /* Charred Oak — default body + heading text */
+  --color-background:     #F4EDD8;   /* Parchment — default page background */
+
+  /* --- Utility Neutrals --- */
+  --color-text-muted:          #5C4A30;   /* Secondary body text, captions, metadata */
+  --color-text-lighter:        #8A7358;   /* Placeholder text, disabled states */
+  --color-border:              #D9C9A8;   /* Section dividers, card outlines, rules */
+  --color-input-border:        #B5A080;   /* Form input borders at rest */
+  --color-error:               #C0392B;   /* Form validation errors */
+  --color-neutral-light-tint:  #F9F4E7;   /* Slightly warmer Parchment tint — alternating menu/content sections */
+
+  /* --- Hero & Overlay Scrims --- */
+  /* All scrims use Charred Oak (warm near-black) — never cold blue-gray */
+  --hero-scrim:           rgba(26, 18, 8, 0.55);   /* Default full-bleed hero image overlay */
+  --overlay-dark-50:      rgba(26, 18, 8, 0.50);   /* Photography-forward sections */
+  --overlay-dark-72:      rgba(26, 18, 8, 0.72);   /* Text-heavy hero panels */
+  --overlay-dark-85:      rgba(26, 18, 8, 0.85);   /* Near-opaque — modal, utility overlays */
+
+  /* --- Component Surface Colors --- */
+  --color-card-bg:        #F4EDD8;   /* Parchment — standard card background */
+  --color-footer-bg:      #1A1208;   /* Charred Oak — footer background */
+  --color-nav-bg:         #2D4A2A;   /* Forest Floor Green — nav background */
+
+
+  /* ============================================================
+     TYPOGRAPHY
+     ============================================================ */
+
+  /* --- Font Families --- */
+  --font-display:         'Coustard', Georgia, serif;
+  --font-body:            'Lora', Georgia, serif;
+
+  /* --- Font Weights --- */
+  --weight-regular:       400;
+  --weight-semibold:      600;
+  --weight-black:         900;
+
+  /* --- Type Scale (Mobile-First: mobile values as :root defaults) --- */
+
+  /* Display / H1 */
+  --text-h1-size:         44px;
+  --text-h1-weight:       900;
+  --text-h1-line-height:  1.05;
+  --text-h1-letter-spacing: -0.01em;
+  --text-h1-font:         var(--font-display);
+
+  /* H2 — Section Heading */
+  --text-h2-size:         32px;
+  --text-h2-weight:       900;
+  --text-h2-line-height:  1.1;
+  --text-h2-letter-spacing: -0.01em;
+  --text-h2-font:         var(--font-display);
+
+  /* H3 — Card / Subsection */
+  --text-h3-size:         24px;
+  --text-h3-weight:       400;
+  --text-h3-line-height:  1.2;
+  --text-h3-letter-spacing: 0;
+  --text-h3-font:         var(--font-display);
+
+  /* H4 — Eyebrow / Label */
+  --text-h4-size:         16px;
+  --text-h4-weight:       600;
+  --text-h4-line-height:  1.3;
+  --text-h4-letter-spacing: 0.12em;
+  --text-h4-font:         var(--font-body);
+
+  /* Body — Standard */
+  --text-body-size:       16px;
+  --text-body-weight:     400;
+  --text-body-line-height: 1.7;
+  --text-body-font:       var(--font-body);
+
+  /* Body Large */
+  --text-body-lg-size:    18px;
+  --text-body-lg-weight:  400;
+  --text-body-lg-line-height: 1.65;
+  --text-body-lg-font:    var(--font-body);
+
+  /* Small / Caption */
+  --text-small-size:      13px;
+  --text-small-weight:    400;
+  --text-small-line-height: 1.5;
+  --text-small-font:      var(--font-body);
+
+  /* Nav Link */
+  --text-nav-size:        15px;
+  --text-nav-weight:      600;
+  --text-nav-line-height: 1;
+  --text-nav-font:        var(--font-body);
+
+  /* CTA Button */
+  --text-cta-size:        15px;
+  --text-cta-weight:      600;
+  --text-cta-line-height: 1;
+  --text-cta-font:        var(--font-body);
+
+  /* Eyebrow Label (used with H2) */
+  --text-eyebrow-size:    13px;
+  --text-eyebrow-weight:  600;
+  --text-eyebrow-line-height: 1;
+  --text-eyebrow-letter-spacing: 0.15em;
+  --text-eyebrow-font:    var(--font-body);
+
+
+  /* ============================================================
+     SPACING SCALE (8px base)
+     ============================================================ */
+
+  --space-1:    8px;    /* Micro — icon-to-label, inline padding */
+  --space-2:    16px;   /* Tight — component internal padding */
+  --space-3:    24px;   /* Card padding, form field spacing */
+  --space-4:    32px;   /* Between small components within a section */
+  --space-5:    48px;   /* Section padding — mobile default */
+  --space-6:    64px;   /* Large between-component spacing */
+  --space-7:    80px;   /* Section padding — mid breakpoint */
+  --space-8:    96px;   /* Section padding — desktop */
+  --space-9:    128px;  /* Hero padding, oversized breathing room */
+
+
+  /* ============================================================
+     LAYOUT
+     ============================================================ */
+
+  --container-max:        1200px;
+  --container-padding:    16px;    /* Mobile minimum side padding */
+  --container-padding-lg: 32px;    /* Desktop side padding */
+
+  --border-radius-sm:     6px;     /* Input fields */
+  --border-radius-md:     8px;     /* Cards and buttons */
+  --border-radius-pill:   40px;    /* Beer style badges */
+
+  --card-shadow:          0 2px 12px rgba(26, 18, 8, 0.08);
+  --card-shadow-hover:    0 6px 24px rgba(26, 18, 8, 0.15);
+
+  --transition-base:      200ms ease;
+  --transition-hover:     150ms ease;
+
+
+  /* ============================================================
+     HERO
+     ============================================================ */
+
+  --hero-min-height:      92vh;    /* Lets content below peek up to encourage scroll */
+  --hero-text-color:      #F4EDD8; /* Parchment — all hero text */
+
+}
+
+
+/* ============================================================
+   DESKTOP TYPOGRAPHY UPGRADES
+   Mobile-first: these override :root values at 769px+
+   ONLY min-width queries — never max-width
+   ============================================================ */
+
+@media (min-width: 769px) {
+
+  :root {
+
+    /* H1 desktop */
+    --text-h1-size:       72px;
+
+    /* H2 desktop */
+    --text-h2-size:       48px;
+
+    /* H3 desktop */
+    --text-h3-size:       32px;
+
+    /* H4 desktop */
+    --text-h4-size:       18px;
+
+    /* Body desktop */
+    --text-body-size:     18px;
+
+    /* Body Large desktop */
+    --text-body-lg-size:  21px;
+
+    /* Small desktop */
+    --text-small-size:    14px;
+
+    /* CTA desktop */
+    --text-cta-size:      16px;
+
+    /* Container padding */
+    --container-padding:  32px;
+
+  }
+
+}
+
+
+/* ============================================================
+   LAYOUT DESKTOP UPGRADES
+   ============================================================ */
+
+@media (min-width: 1024px) {
+
+  :root {
+    --container-padding:  40px;
+  }
+
+}

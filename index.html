@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patch Brewing Co. | Craft Brewery in Gordonsville, VA</title>
+  <meta name="description" content="Craft brewery on 14 acres in Gordonsville, VA. Dog-friendly taproom, live music, food truck, and an off-leash dog park. Your whole crew is welcome here.">
+
+  <!-- JSON-LD Structured Data — Home -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "#website",
+        "name": "Patch Brewing Company",
+        "url": "https://www.patchbrewingco.com"
+      },
+      {
+        "@type": "BreweryOrWinery",
+        "@id": "#business",
+        "name": "Patch Brewing Company",
+        "url": "https://www.patchbrewingco.com",
+        "description": "Family- and dog-friendly craft brewery on a 14-acre estate in Gordonsville, Virginia. House-crafted beers, County Line Food Truck, off-leash dog park, baseball field, live music, and private event spaces.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Gordonsville",
+          "addressRegion": "VA",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 38.1348,
+          "longitude": -78.1850
+        },
+        "priceRange": "$$",
+        "servesCuisine": ["Burgers", "Bratwurst", "American"],
+        "hasMenu": "https://www.patchbrewingco.com/menu",
+        "amenityFeature": [
+          {"@type": "LocationFeatureSpecification", "name": "Off-Leash Dog Park", "value": true},
+          {"@type": "LocationFeatureSpecification", "name": "Baseball Field", "value": true},
+          {"@type": "LocationFeatureSpecification", "name": "Children's Play Area", "value": true},
+          {"@type": "LocationFeatureSpecification", "name": "Event Pavilion", "value": true},
+          {"@type": "LocationFeatureSpecification", "name": "Dog Friendly", "value": true},
+          {"@type": "LocationFeatureSpecification", "name": "Family Friendly", "value": true},
+          {"@type": "LocationFeatureSpecification", "name": "Live Music", "value": true},
+          {"@type": "LocationFeatureSpecification", "name": "Outdoor Seating", "value": true}
+        ],
+        "sameAs": [
+          "https://www.facebook.com/Patchbrewingco",
+          "https://www.instagram.com/patchbrewingco",
+          "https://www.tiktok.com/@patchbrewingco",
+          "https://www.tripadvisor.com/Attraction_Review-g57778-d23682766-Reviews-Patch_Brewing_Co-Gordonsville_Virginia.html"
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "#homepage",
+        "url": "https://www.patchbrewingco.com",
+        "name": "Patch Brewing Co. | Craft Brewery in Gordonsville, VA",
+        "description": "Craft brewery on 14 acres in Gordonsville, VA. Dog-friendly taproom, live music, food truck, and an off-leash dog park. Your whole crew is welcome here.",
+        "isPartOf": {"@id": "#website"},
+        "about": {"@id": "#business"},
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.patchbrewingco.com"
+            }
+          ]
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="global/global.css">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Skip Link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- SITE HEADER — Root Level (index.html) -->
+  <!-- nav-overlay is injected by nav.js — do not include as a static HTML element -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+
+      <!-- Logo -->
+      <a class="nav__logo" href="index.html" aria-label="Patch Brewing Co. — Home">
+        PATCH BREWING CO.
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav__links" role="list">
+        <li class="nav__item"><a class="nav__link" href="pages/about/about.html">About</a></li>
+        <li class="nav__item"><a class="nav__link" href="pages/beer/beer.html">Beer</a></li>
+        <li class="nav__item"><a class="nav__link" href="pages/menu/menu.html">Menu</a></li>
+        <li class="nav__item"><a class="nav__link" href="pages/events/events.html">Events</a></li>
+        <li class="nav__item"><a class="nav__link" href="pages/private-events/private-events.html">Private Events</a></li>
+        <li class="nav__item"><a class="nav__link" href="pages/visit-us/visit-us.html">Visit Us</a></li>
+        <li class="nav__item"><a class="nav__link" href="pages/contact/contact.html">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger Toggle (mobile) -->
+      <button
+        class="nav__toggle"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <!-- Mobile Nav Panel -->
+      <div class="nav__mobile-menu" id="mobile-menu" aria-hidden="true">
+        <ul class="nav__mobile-links" role="list">
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="pages/about/about.html">About</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="pages/beer/beer.html">Beer</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="pages/menu/menu.html">Menu</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="pages/events/events.html">Events</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="pages/private-events/private-events.html">Private Events</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="pages/visit-us/visit-us.html">Visit Us</a></li>
+          <li class="nav__mobile-item"><a class="nav__link nav__mobile-link" href="pages/contact/contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO — Character + Problem (SB7 Element 1 & 2)
+         Full-bleed, text anchored lower-left
+         ============================================================ -->
+    <section class="home-hero hero hero--full-bleed" aria-label="Hero">
+      <img
+        class="hero__bg"
+        src="https://images.unsplash.com/photo-1472653816316-3ad6f10a6592?w=1600&q=85"
+        alt="Large group of people relaxing on a sunny green lawn on a warm afternoon"
+        width="1600"
+        height="900"
+        loading="eager"
+      >
+      <!-- Gradient scrim: heavy at bottom where text sits, fades up -->
+      <div class="hero__scrim hero__scrim--gradient"></div>
+
+      <div class="home-hero__content">
+        <h1 class="chalk-headline hero__headline">Welcome Home</h1>
+        <p class="home-hero__sub hero__sub">A brewery your whole crew can actually come to — dogs and all.</p>
+        <div class="cta-row hero__cta">
+          <a class="btn-primary" href="pages/visit-us/visit-us.html">Plan Your Visit</a>
+          <a class="btn-ghost" href="pages/beer/beer.html">What's On Tap</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         AMENITIES STRIP — SB7 Plan Step 1
+         Five feature tiles: Forest Floor Green bg
+         ============================================================ -->
+    <section class="section section--green amenities-strip section-animate" aria-label="Amenities">
+      <div class="container">
+        <ul class="amenities-strip__list" role="list">
+          <li class="amenities-strip__item">
+            <span class="amenities-strip__icon" aria-hidden="true">🐕</span>
+            <strong class="amenities-strip__label">Dog Park</strong>
+            <span class="amenities-strip__desc">Off-leash and fenced. Your dog runs. You relax.</span>
+          </li>
+          <li class="amenities-strip__item">
+            <span class="amenities-strip__icon" aria-hidden="true">⚾</span>
+            <strong class="amenities-strip__label">Baseball Field</strong>
+            <span class="amenities-strip__desc">A real one. Come watch, come play, come settle something.</span>
+          </li>
+          <li class="amenities-strip__item">
+            <span class="amenities-strip__icon" aria-hidden="true">🛝</span>
+            <strong class="amenities-strip__label">Kids' Play Area</strong>
+            <span class="amenities-strip__desc">They've got somewhere to be. So do you.</span>
+          </li>
+          <li class="amenities-strip__item">
+            <span class="amenities-strip__icon" aria-hidden="true">🎵</span>
+            <strong class="amenities-strip__label">Live Music</strong>
+            <span class="amenities-strip__desc">Fridays, Saturdays, and occasional Sunday afternoons. Check the calendar.</span>
+          </li>
+          <li class="amenities-strip__item">
+            <span class="amenities-strip__icon" aria-hidden="true">🏛️</span>
+            <strong class="amenities-strip__label">Event Pavilion</strong>
+            <span class="amenities-strip__desc">Big enough for a wedding, a company party, or just a great Tuesday.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT PATCH — Guide: Empathy + Authority (SB7 Element 3)
+         2-col desktop: text left, image right
+         ============================================================ -->
+    <section class="section section--parchment about-patch" aria-labelledby="about-patch-heading">
+      <div class="container">
+        <div class="about-patch__grid">
+          <div class="about-patch__text">
+            <span class="eyebrow">Our Story</span>
+            <h2 id="about-patch-heading">From Abandoned VFW to 14 Acres of Yours</h2>
+            <p>We bought a VFW hall. The property was overgrown, the drainage was a project, and the dog park was a jungle. We saw what it could be — a gathering place for everyone, not just someone.</p>
+            <p>That was the beginning. We cleared it, built it, brewed it, and opened the door. Today Patch Brewing Company sits on 14 acres in Gordonsville, Virginia, with a taproom full of house-crafted beer, a food truck running every day we're open, and more space to spread out than any venue in the county.</p>
+            <p>The name is Patch. The neighborhood is yours — regardless of where you're actually from.</p>
+
+            <!-- Stat callout visual break -->
+            <div class="stat-callout" aria-label="Stat callout">
+              <p class="stat-callout__figure">14 acres.</p>
+              <p class="stat-callout__sub">One neighborhood brewery.</p>
+            </div>
+
+            <a class="btn-primary" href="pages/about/about.html">Read Our Full Story</a>
+          </div>
+
+          <div class="about-patch__image">
+            <img
+              src="https://images.unsplash.com/photo-1727570007325-91eb987ff849?w=1200&q=85"
+              alt="Aerial view of a wide open green field stretching to the horizon under clear sky"
+              width="1200"
+              height="800"
+              loading="lazy"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EVENTS CALENDAR — SB7 Plan Step 2
+         ============================================================ -->
+    <section class="section section--parchment events-preview" aria-labelledby="events-preview-heading">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">What's Happening</span>
+          <h2 id="events-preview-heading">This Week at Patch</h2>
+        </div>
+        <!-- COPY FLAG: event listings pending client calendar -->
+        <p>Live music every Friday and Saturday night. Karaoke every Thursday. Acoustic Sunday Sessions on alternating Sunday afternoons. Check back — we update weekly.</p>
+        <div class="mt-4">
+          <a class="btn-primary" href="pages/events/events.html">See All Events</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BEER CALLOUT — The Craft Moment (SB7 Plan Step 3)
+         Background: Harvest Amber — FIRST of two amber sections site-wide
+         ============================================================ -->
+    <section class="section section--amber beer-callout section-animate" aria-labelledby="beer-callout-heading">
+      <div class="container">
+        <div class="section-intro--centered">
+          <span class="eyebrow">What's On Tap</span>
+          <h2 id="beer-callout-heading">Made Here. Poured Cold.</h2>
+          <p>We brew our own. House ales, lagers, seasonals, and rotating taps you won't find anywhere else. Plus local ciders, wines, and canned cocktails for everyone who walks through the door.</p>
+        </div>
+
+        <ul class="beer-callout__cards" role="list">
+          <li class="card beer-callout__card">
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: beer name, style, ABV, tasting note] -->
+            <p class="card__meta">House Brew · [ABV]%</p>
+            <h3 class="card__title">[Beer Name]</h3>
+            <p class="card__body">[Style] — [Tasting note. Client to provide.]</p>
+          </li>
+          <li class="card beer-callout__card">
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: beer name, style, ABV, tasting note] -->
+            <p class="card__meta">House Brew · [ABV]%</p>
+            <h3 class="card__title">[Beer Name]</h3>
+            <p class="card__body">[Style] — [Tasting note. Client to provide.]</p>
+          </li>
+          <li class="card beer-callout__card">
+            <!-- COPY FLAG: [NEEDS CLIENT REVIEW: beer name, style, ABV, tasting note] -->
+            <p class="card__meta">House Brew · [ABV]%</p>
+            <h3 class="card__title">[Beer Name]</h3>
+            <p class="card__body">[Style] — [Tasting note. Client to provide.]</p>
+          </li>
+        </ul>
+
+        <div class="beer-callout__cta text-center mt-5">
+          <a class="btn-primary beer-callout__btn" href="pages/beer/beer.html">See the Full Tap List</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SUCCESS VISION — Transformation (SB7 Elements 6 & 7)
+         Photography-driven, cinematic width
+         ============================================================ -->
+    <section class="section section--parchment success-vision" aria-labelledby="success-vision-heading">
+      <div class="container">
+        <h2 id="success-vision-heading">Your Whole Crew. Your Regular Spot.</h2>
+        <p>The dog is off-leash in the park. Your kids are doing something you don't need to supervise. A band is setting up for tonight and someone at the next table just recommended a beer you're about to order. The grill is going, the sun is getting low, and nobody's checking their phone.</p>
+        <p>That's a Saturday at Patch. You didn't have to split the group. You didn't have to leave anyone at home. You just went to the brewery.</p>
+      </div>
+
+      <!-- Full-width cinematic image as visual break -->
+      <div class="success-vision__image-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1557944941-6e2dae30f0aa?w=1600&q=85"
+          alt="Friends and family relaxing outdoors on a sunny afternoon at a casual outdoor gathering"
+          width="1600"
+          height="900"
+          loading="lazy"
+        >
+      </div>
+
+      <div class="container">
+        <p class="success-vision__closing"><em>From looking for somewhere to go, to knowing exactly where you're headed — that's what a regular spot feels like. You're a Patch regular now.</em></p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PRIVATE EVENTS CTA — Direct CTA (SB7 Element 5)
+         Background: Forest Floor Green
+         ============================================================ -->
+    <section class="section section--green private-events-cta section-animate" aria-labelledby="private-events-cta-heading">
+      <div class="container">
+        <div class="private-events-cta__grid">
+          <div class="private-events-cta__text">
+            <span class="eyebrow">Private Events</span>
+            <h2 id="private-events-cta-heading" class="chalk-headline">Looking for a Venue?</h2>
+            <p>Rent the pavilion. Book the taproom. Reserve the whole place. 14 acres and three distinct event spaces — for occasions that deserve more than a rented conference room.</p>
+            <a class="btn-primary" href="pages/private-events/private-events.html">Reserve Your Space</a>
+          </div>
+          <div class="private-events-cta__image">
+            <img
+              src="https://images.unsplash.com/photo-1527359443443-84a48aec73d2?w=1200&q=85"
+              alt="Outdoor gazebo with white curtains and warm string lights set for an evening event"
+              width="1200"
+              height="675"
+              loading="lazy"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SITE FOOTER — Root Level (index.html) -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <!-- Upper: 3-column grid -->
+      <div class="footer__upper">
+        <div class="footer__grid">
+
+          <!-- Column 1: Visit -->
+          <div class="footer__col">
+            <p class="footer__col-title">Visit</p>
+            <ul class="footer__links" role="list">
+              <li class="footer__link-item"><a class="footer__link" href="pages/visit-us/visit-us.html">Visit Us</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="pages/events/events.html">Events</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="pages/private-events/private-events.html">Private Events</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Explore -->
+          <div class="footer__col">
+            <p class="footer__col-title">Explore</p>
+            <ul class="footer__links" role="list">
+              <li class="footer__link-item"><a class="footer__link" href="pages/beer/beer.html">Beer</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="pages/menu/menu.html">Menu</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="pages/about/about.html">About</a></li>
+              <li class="footer__link-item"><a class="footer__link" href="pages/contact/contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Connect -->
+          <div class="footer__col">
+            <p class="footer__col-title">Connect</p>
+            <p class="footer__tagline">Your neighborhood brewery, regardless of your current neighborhood.</p>
+            <ul class="footer__social-links" role="list">
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.facebook.com/Patchbrewingco" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on Facebook">Facebook</a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.instagram.com/patchbrewingco" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on Instagram">Instagram</a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.tiktok.com/@patchbrewingco" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on TikTok">TikTok</a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="https://www.tripadvisor.com/Restaurant_Review-g57936-d23871373-Reviews-Patch_Brewing_Company-Gordonsville_Virginia.html" target="_blank" rel="noopener noreferrer" aria-label="Patch Brewing Co. on TripAdvisor">TripAdvisor</a>
+              </li>
+            </ul>
+          </div>
+
+        </div><!-- /.footer__grid -->
+      </div><!-- /.footer__upper -->
+
+      <!-- Legal bar -->
+      <div class="footer__legal">
+        <p>&copy; <span id="copyright-year"></span> Patch Brewing Company. Gordonsville, Virginia.</p>
+      </div>
+
+    </div><!-- /.container -->
+  </footer>
+
+  <script src="global/nav.js" defer></script>
+</body>
+</html>
